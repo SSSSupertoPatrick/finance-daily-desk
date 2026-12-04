@@ -1,8 +1,75 @@
 {
-  "updated": "2026-11-30",
-  "note": "周一核验窗口扩至11月27日及周末：新增中国临床阶段融资与海外控股权交割各一则；其余为历史档案并保留原公告日期。尚未核验到本窗口内更多可靠IPO新增，不以旧交易填充今日案例。",
-  "status": "本期核验新增2则 · 保留真实事件日期",
+  "updated": "2026-12-04",
+  "note": "本期新增核验12月3日披露的投资终止事项；不将投资额度、认缴计划当作已完成融资。未核验到本窗口内其他充分可靠的创投融资、并购或IPO新增，历史案例保留原公告日期。",
+  "status": "新增核验1则投资终止进展",
   "cases": [
+    {
+      "id": "zhangjiang-jiyixin-investment-ended-20261203",
+      "category": "capital",
+      "type": "产业资本 · 终止投资",
+      "region": "中国 · 上海",
+      "date": "2026-12-03",
+      "title": "张江浩成终止投资极意芯联：董事会额度不等于钱已到账",
+      "company": "张江高科／张江浩成／极意芯联",
+      "amount": "不超过1亿",
+      "unit": "元人民币（原拟投资上限）",
+      "amountLabel": "原拟不超过1亿元，非本次到账金额",
+      "stage": "终止首轮融资相关投资；此前尚未实质开展",
+      "color": "pink",
+      "intro": "这是12月3日新披露的进度变化，不是新增完成融资。原拟投资上限不能当作实际损失或已投入资金。",
+      "facts": [
+        "张江高科12月3日披露董事会决议，同意全资子公司张江浩成终止对极意芯联本轮投资。",
+        "此前批准的拟投资金额不超过人民币1亿元；截至本次决议日，投资尚未实质开展。",
+        "公告称标的因战略调整及长期发展规划终止首轮融资工作，张江浩成不再推进本轮投资。"
+      ],
+      "parties": "原拟投资方：张江高科全资子公司张江浩成；标的：上海极意芯联科技有限公司；未披露本轮其他投资方的完整安排。",
+      "business": "分析：产业投资从内部审批到交易开展存在执行条件。终止可以改变资本配置路径，但尚未实质开展的计划不能直接算成已投资损失；也不能据此判断标的技术或盈利情况。",
+      "flow": [
+        "内部批准形成投资上限",
+        "本次决议确认尚未实质开展",
+        "标的终止首轮融资，投资方不再推进本轮"
+      ],
+      "moneyUse": [
+        "本次不是新增到账，不能列作研发资金已获得支持",
+        "公告未披露已支付金额或具体资金用途分配，不绘制比例"
+      ],
+      "milestones": [
+        {
+          "name": "此前批准不超过1亿元拟投资",
+          "state": "done"
+        },
+        {
+          "name": "12月2日董事会决议、3日披露终止",
+          "state": "done"
+        },
+        {
+          "name": "后续其他融资安排，未披露",
+          "state": "next"
+        }
+      ],
+      "watch": [
+        {
+          "title": "重新融资",
+          "text": "看后续是否有新的正式交易公告，不把本轮终止推广为永久停止融资。",
+          "kind": "business"
+        },
+        {
+          "title": "会计影响",
+          "text": "以正式财务披露为准，不把原上限当作损失。",
+          "kind": "finance"
+        }
+      ],
+      "unknown": [
+        "未披露估值、股份比例、其他投资方完整交易条款",
+        "未披露已支付款项；不得推断为支付1亿元或损失1亿元"
+      ],
+      "plain": "像先批准最多1万元装修预算，施工没实质启动便取消；预算上限不是已经花掉的钱。",
+      "source": {
+        "name": "张江高科 · 12月3日董事会原公告",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225703735.PDF"
+      },
+      "number": "01"
+    },
     {
       "id": "curegene-cplus-20261127",
       "category": "funding",
@@ -68,7 +135,7 @@
         "name": "柯君医药 · 2026-11-27公司公告",
         "url": "https://www.curegene.com.cn/gongsixinwen/358.html"
       },
-      "number": "01"
+      "number": "02"
     },
     {
       "id": "ccba-control-sale-completed-20261127",
@@ -135,7 +202,7 @@
         "name": "The Coca-Cola Company · 11月27日交割公告",
         "url": "https://investors.coca-colacompany.com/news-events/press-releases/detail/1179/the-coca-cola-company-and-gutsche-family-investments-close-on-sale-of-controlling-interest-in-coca-cola-beverages-africa-to-coca-cola-hbc-ag"
       },
-      "number": "02"
+      "number": "03"
     },
     {
       "id": "jiutian-seriesa-20261125",
@@ -210,7 +277,7 @@
         "name": "投资界首发：转述公司声明及资金用途",
         "url": "https://news.pedaily.cn/202611/572348.shtml"
       },
-      "number": "03"
+      "number": "04"
     },
     {
       "id": "angtuo-seriesb-reported-20261123",
@@ -282,7 +349,7 @@
         "name": "交叉核对：新时空",
         "url": "https://www.newtimespace.com/zh-cn/tech/1463960.html"
       },
-      "number": "04"
+      "number": "05"
     },
     {
       "id": "bohai-grui-agreement-20261121",
@@ -353,7 +420,7 @@
         "name": "公司公告全文镜像（新浪财经）",
         "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=10000749&gather=1&id=12717455"
       },
-      "number": "05"
+      "number": "06"
     },
     {
       "id": "changyuandonggu-inquiry-delay-20261118",
@@ -414,7 +481,7 @@
         "name": "上交所刊载的延期回复公告",
         "url": "https://big5.sse.com.cn/site/cht/www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-11-18/603950_20261118_W49W.pdf"
       },
-      "number": "06"
+      "number": "07"
     },
     {
       "id": "shanghai-yahong-tender-20261117",
@@ -476,7 +543,7 @@
         "name": "上海亚虹要约收购报告书",
         "url": "https://static.cninfo.com.cn/finalpage/2026-11-17/1225673196.PDF"
       },
-      "number": "07"
+      "number": "08"
     },
     {
       "id": "sinotau-hk-offer-20261116",
@@ -533,7 +600,7 @@
         "name": "港交所刊载的先通医药招股章程及时间表",
         "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1116/2026111600012_c.pdf"
       },
-      "number": "08"
+      "number": "09"
     },
     {
       "id": "taboola-dianomi-effective-20261116",
@@ -599,7 +666,7 @@
         "name": "Taboola 发布的协议生效公告",
         "url": "https://investors.taboola.com/static-files/5f0abfdc-4c5a-41e6-b21c-6e3f87730c82"
       },
-      "number": "09"
+      "number": "10"
     },
     {
       "id": "icbc-capital-review-20261111",
@@ -655,7 +722,7 @@
         "name": "工商银行审核进展与原计划",
         "url": "https://www.thepaper.cn/newsDetail_forward_34453542"
       },
-      "number": "10"
+      "number": "11"
     },
     {
       "id": "loreal-pam2l-20261108",
@@ -710,7 +777,7 @@
         "name": "欧莱雅中国发布稿",
         "url": "https://www.prnasia.com/story/555303-1.shtml"
       },
-      "number": "11"
+      "number": "12"
     },
     {
       "id": "huaxin-csn-20261109",
@@ -765,7 +832,7 @@
         "name": "华新建材交易公告全文（公开转载）",
         "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12696326&stockid=600801"
       },
-      "number": "12"
+      "number": "13"
     },
     {
       "id": "sand-ai-a-plus-20261105",
@@ -773,7 +840,7 @@
       "type": "创投融资",
       "region": "中国",
       "date": "2026-11-05",
-      "number": "13",
+      "number": "14",
       "title": "2亿美元之后：模型、算力与付费客户怎么接上？",
       "company": "Sand.ai · 视频生成模型",
       "amount": "2",
@@ -869,7 +936,7 @@
       "type": "创投融资",
       "region": "中国",
       "date": "2026-11-03",
-      "number": "14",
+      "number": "15",
       "title": "5亿元C+轮之后，资金怎样走向产品价值？",
       "company": "暖芯迦 · 视觉脑机接口",
       "amount": "5",
@@ -945,7 +1012,7 @@
       "type": "产业资本",
       "region": "中国",
       "date": "2026-10-30",
-      "number": "15",
+      "number": "16",
       "title": "50亿的投资计划，离真正投出去还有几步？",
       "company": "招商公路 × 人工智能产业基金",
       "amount": "50",
@@ -1046,7 +1113,7 @@
       "type": "创投融资",
       "region": "全球 · 美国",
       "date": "2026-10-29",
-      "number": "16",
+      "number": "17",
       "title": "都叫融资，这1亿美元其实分成两种钱。",
       "company": "Collective · 面向个体创业者的财务平台",
       "amount": "1",
@@ -1137,7 +1204,7 @@
       "type": "创投融资",
       "region": "中国",
       "date": "2026-10-28",
-      "number": "17",
+      "number": "18",
       "title": "7亿元B轮之后，脑机接口还要闯哪些关？",
       "company": "脑虎科技 · 脑机接口",
       "amount": "7",
