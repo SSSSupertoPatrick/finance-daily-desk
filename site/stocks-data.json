@@ -1,144 +1,144 @@
 {
-  "updated": "2026-12-04",
-  "note": "09:00基准：以下均采用12月3日最近已完成常规交易日，不含4日盘中。美股个股检索多次返回3日盘中缓存，未冒充收盘，两个方向暂缺。欧洲精确收盘点位来源有差异，本期不填；未完整核验的成交、市场广度与南向资金数据不填。",
+  "updated": "2026-12-07",
+  "note": "12月7日09:00基准，四地均采用12月4日最近已完成常规交易日；本期延迟执行，不含7日亚洲盘中、美股隔夜或4日盘后。各区域各重新核验上涨、下跌代表一只。欧洲数据按当地4日收盘核对，剔除仍停留3日的晨报；未完整核验的全市场广度、板块排名及南向资金不填。",
   "markets": [
     {
       "id": "a-shares",
       "name": "A股观察",
       "label": "CHINA / A-SHARES",
-      "lead": "指数小幅下行与部分个股上涨并存；不把题材热度写成新增订单。",
-      "tradingDate": "2026-12-03",
+      "lead": "成长指数回撤更深；消费与光通信两个案例，分别观察现金流预期和资本开支链条。",
+      "tradingDate": "2026-12-04",
       "session": "Asia/Shanghai · 人民币 · 15:00常规收盘",
       "indices": [
         {
           "name": "上证指数",
           "code": "000001",
-          "close": "3,664.02",
-          "change": -0.1,
-          "date": "2026-12-03",
-          "source": "https://finance.sina.com.cn/jjxw/2026-12-03/doc-inkavyuc2270078.shtml"
+          "close": "3,618.69",
+          "change": -1.24,
+          "date": "2026-12-04",
+          "source": "https://news.10jqka.com.cn/20261204/c682549022.shtml"
         },
         {
           "name": "深证成指",
           "code": "399001",
-          "close": "11,035.20",
-          "change": -0.25,
-          "date": "2026-12-03",
-          "source": "https://finance.sina.com.cn/jjxw/2026-12-03/doc-inkavyuc2270078.shtml"
+          "close": "10,701.06",
+          "change": -3.03,
+          "date": "2026-12-04",
+          "source": "https://news.10jqka.com.cn/20261204/c682549022.shtml"
         },
         {
           "name": "创业板指",
           "code": "399006",
-          "close": "2,464.51",
-          "change": -0.8,
-          "date": "2026-12-03",
-          "source": "https://finance.sina.com.cn/jjxw/2026-12-03/doc-inkavyuc2270078.shtml"
+          "close": "2,354.09",
+          "change": -4.48,
+          "date": "2026-12-04",
+          "source": "https://news.10jqka.com.cn/20261204/c682549022.shtml"
         },
         {
-          "name": "沪深300（约4059点）",
+          "name": "沪深300",
           "code": "000300",
-          "close": "",
-          "change": -0.4,
-          "date": "2026-12-03",
-          "source": "https://www.caizhongshe.cn/article-7534153882856519253.html"
+          "close": "4,005.79",
+          "change": -1.33,
+          "date": "2026-12-04",
+          "source": "https://news.10jqka.com.cn/20261204/c682549022.shtml"
         }
       ],
       "sources": [
         {
-          "name": "博时市场点评 · 当日收盘",
-          "url": "https://finance.sina.com.cn/jjxw/2026-12-03/doc-inkavyuc2270078.shtml"
+          "name": "同花顺 · 12月4日收盘指数",
+          "url": "https://news.10jqka.com.cn/20261204/c682549022.shtml"
         },
         {
-          "name": "财中社 · 沪深300变动",
-          "url": "https://www.caizhongshe.cn/article-7534153882856519253.html"
+          "name": "第一财经收盘报道（东方财富转载）",
+          "url": "https://finance.eastmoney.com/a/202612043947642833.html"
         }
       ],
       "focus": [
         {
-          "title": "指数与个股体感可以不同",
-          "date": "2026-12-03",
-          "fact": "三大指数收跌，收盘点位见上表；沪深300跌0.40%，精确点位本期未充分核验，保留约数说明。",
-          "plain": "指数由成分与权重决定，不能由指数下跌推定所有股票下跌。",
-          "watch": "分析：观察后续盈利、回款及成交持续性；本期不制作未经统一口径核验的全市场涨跌家数与板块排名。",
-          "source": "https://finance.sina.com.cn/jjxw/2026-12-03/doc-inkavyuc2270078.shtml"
+          "title": "下跌幅度分化：指数跌幅不等于每只股票的表现",
+          "date": "2026-12-04",
+          "fact": "4日上证指数跌1.24%，创业板指跌4.48%。收盘报道给出的沪深成交额约2.02万亿元；这是成交总额，不是资金净流出。未完整核验统一范围的涨跌家数，本页不列精确广度。",
+          "plain": "分析：不同指数装的股票、权重不同。科技成长回撤较大时，单看上证指数可能低估部分持仓的波动。",
+          "watch": "观察权重行业、成交是否持续与正式公司公告，不把放量直接解释为所有资金撤离。",
+          "source": "https://finance.eastmoney.com/a/202612043947642833.html"
         }
       ],
       "lesson": {
-        "title": "累计偏离值不是当日涨幅",
-        "text": "连续多日的异常波动认定有特定规则与累计口径，不能把“累计超过20%”写成某一天上涨20%，也不能由异常波动公告认定存在违规交易。"
+        "title": "成交额不是资金净流出",
+        "text": "一次交易同时有买方和卖方。成交额反映买卖发生的总规模，不能直接称为资金流入或流出；所谓主力资金也依赖平台划单口径，不等于已知机构真实动机。"
       },
       "representatives": [
         {
           "direction": "up",
-          "name": "启明星辰",
-          "ticker": "002439.SZ",
-          "price": "15.66",
-          "change": 6.46,
-          "market": "A股 · 深圳主板",
+          "name": "贵州茅台",
+          "ticker": "600519.SH",
+          "price": "1,513.00",
+          "change": 1.89,
           "currency": "人民币",
+          "market": "A股 · 上海主板",
           "session": "Asia/Shanghai · 人民币 · 15:00常规收盘",
-          "tradeDate": "2026-12-03",
-          "selection": "网络安全方向受到关注，且公司公开提示AI业务边界，适合比较题材与实际收入。",
+          "selection": "消费龙头在指数下跌时上涨，适合观察现金流、品牌与渠道改革，不宣称涨幅第一。",
           "facts": [
-            "3日收盘15.66元，上涨6.46%。",
-            "公司异常波动公告称AI安全仍处早期，需求尚待培育验证，相关收入占比较小；这是风险提示，不等同新增长订单。"
+            "4日收盘1513.00元，上涨1.89%。",
+            "公司2026年三季报显示，前三季度营业收入约1309.71亿元、同比增1.96%，归母净利润约644.67亿元、同比减0.25%；这是10月底披露的既有经营背景。"
           ],
-          "cause": "分析：安全需求预期可能提高关注度，但热度不等于当期业绩；公告对收入贡献作出限制，不能按题材推算利润。",
+          "cause": "分析：消费龙头的盈利与现金流可见度，可能在风险偏好走弱时获得相对关注；本期未核验到可直接解释当天涨幅的新增公司公告，不能断言资金避险买入。",
           "logic": [
-            "安全需求先形成预算",
-            "预算要转为合同、部署与验收",
-            "收入回款与研发成本共同决定盈利"
+            "品牌和渠道影响销量与实际成交价格",
+            "销量、产品结构、费用共同决定经营利润",
+            "持续回款与分红预期影响估值，增长放缓仍会约束定价"
           ],
-          "plain": "像大家开始重视门锁，但问询多不等于锁都已卖出。",
-          "watch": "跟踪正式订单、验收、收入占比和现金流。",
-          "boundary": "公告包含收盘后信息，不能倒推为白天涨价原因；未核验买方具体动机。",
+          "plain": "像经营成熟的老店，客流未暴增，但大家仍会看招牌、收钱能力和成本。",
+          "watch": "实际终端需求、渠道库存、价格、回款与正式利润分配安排。",
+          "boundary": "单日上涨不证明消费全面复苏；历史财报不能当作4日新增利好，也不能凭品牌推算未来收益。",
+          "limitStatus": "未核验逐笔触板记录；收盘涨1.89%，不标注涨停或封板。",
           "sources": [
             {
-              "name": "当日收盘记录",
-              "url": "https://www.hstong.com/news/detail/10261203179121676"
+              "name": "证券之星 · 4日收盘",
+              "url": "https://stock.stockstar.com/RB2026120500005222.shtml"
             },
             {
-              "name": "公司异常波动公告全文",
-              "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12740593&stockid=002439"
+              "name": "公司2026年第三季度报告",
+              "url": "https://www.moutai.com.cn/mtgf/articleFileDir/2026-11/10/2cc56d1a831c4563abd5f9fc75f45116.pdf"
             }
           ],
-          "limitStatus": "本期未独立核验涨跌停价与触板记录，不标注触板或封板。"
+          "tradeDate": "2026-12-04"
         },
         {
           "direction": "down",
           "name": "中际旭创",
           "ticker": "300308.SZ",
-          "price": "484.13",
-          "change": -2.12,
-          "market": "A股 · 深圳创业板",
+          "price": "440.00",
+          "change": -9.12,
           "currency": "人民币",
+          "market": "A股 · 深圳创业板",
           "session": "Asia/Shanghai · 人民币 · 15:00常规收盘",
-          "tradeDate": "2026-12-03",
-          "selection": "光通信龙头在科技波动中的代表，资料可核验；此次重新检索，不沿用上期上涨方向。",
+          "selection": "高速光模块是AI基础设施链条的重要环节，回撤可用来解释需求预期与估值的双重影响。",
           "facts": [
-            "3日收盘484.13元，下跌2.12%。",
-            "公司10月30日三季报披露前三季度收入增长；旧业绩只作背景，非当天新催化。"
+            "4日日线记录收盘440.00元，下跌9.12%，日内最低440.00元。",
+            "公司三季报为既有经营披露，不能把当天股价下跌反推为客户取消订单。"
           ],
-          "cause": "分析：估值和成长预期波动可能压制价格，本期未核验到当天直接导致下跌的独立公司利空。",
+          "cause": "分析：AI资本开支预期、估值与风险偏好变化都可能影响光通信链条，但本期没有核验到公司4日新增订单变化公告，无法拆分各因素对股价的贡献。",
           "logic": [
-            "算力建设支持光互联需求",
-            "交付和回款决定收入兑现",
-            "若估值预期更快变化，经营增长与股价仍可能分化"
+            "数据中心扩建带来高速互连需求",
+            "客户预算须转化为订单、交付及验收",
+            "盈利取决于产品结构和成本，估值还取决于市场愿付的倍数"
           ],
-          "plain": "车道需求仍在，不等于承包商报价每天都涨。",
-          "watch": "新披露的产品结构、交付、利润和经营现金流。",
-          "boundary": "不由跌价推测订单取消，也不混用H股价格。",
+          "plain": "像城市修路需要更多路口设备，但大家对扩建速度的预期变化，会先影响设备商的估价。",
+          "watch": "客户资本开支、正式订单披露、交付节奏、毛利率及应收账款。",
+          "boundary": "不把美股4日稍后收盘当作A股当日早先下跌的确定原因，不推测未披露砍单。",
+          "limitStatus": "创业板通常实行20%日涨跌幅限制；本日记录的-9.12%不是跌停，不能称最终封板。",
           "sources": [
             {
-              "name": "历史日线",
+              "name": "英为财情 · 4日历史日线",
               "url": "https://cn.investing.com/equities/shandong-zhongji-electrical-historical-data"
             },
             {
-              "name": "公司三季报",
+              "name": "中际旭创三季报（既有背景）",
               "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225643953.PDF"
             }
           ],
-          "limitStatus": "本期未独立核验涨跌停价与触板记录，不标注触板或封板。"
+          "tradeDate": "2026-12-04"
         }
       ]
     },
@@ -146,135 +146,135 @@
       "id": "hk-stocks",
       "name": "港股观察",
       "label": "HONG KONG / HK EQUITIES",
-      "lead": "恒指、恒科与国企指数收跌，医药股仍有上涨；南向成交不等于净买入。",
-      "tradingDate": "2026-12-03",
+      "lead": "三大指数收跌；AI模型与创新药分别观察技术发布、临床证据到收入的距离。",
+      "tradingDate": "2026-12-04",
       "session": "Asia/Hong_Kong · 港元 · 常规收市（含收市竞价）",
       "indices": [
         {
           "name": "恒生指数",
           "code": "HSI",
-          "close": "22,536.62",
-          "change": -0.56,
-          "date": "2026-12-03",
-          "source": "https://m.cls.cn/detail/2552011"
+          "close": "22,272.52",
+          "change": -1.17,
+          "date": "2026-12-04",
+          "source": "https://finance.eastmoney.com/a/202612043947680782.html"
         },
         {
           "name": "恒生科技指数",
           "code": "HSTECH",
-          "close": "3,517.81",
-          "change": -0.64,
-          "date": "2026-12-03",
-          "source": "https://m.cls.cn/detail/2552011"
+          "close": "3,469.14",
+          "change": -1.38,
+          "date": "2026-12-04",
+          "source": "https://finance.eastmoney.com/a/202612043947680782.html"
         },
         {
           "name": "恒生中国企业指数",
           "code": "HSCEI",
-          "close": "7,532.38",
+          "close": "7,459.12",
           "change": -0.97,
-          "date": "2026-12-03",
-          "source": "https://m.cls.cn/detail/2552011"
+          "date": "2026-12-04",
+          "source": "https://stock360.hkej.com/quotePlus/09926"
         }
       ],
       "sources": [
         {
-          "name": "财联社 · 3日收盘",
-          "url": "https://m.cls.cn/detail/2552011"
+          "name": "东方财富 · 4日港股收盘",
+          "url": "https://finance.eastmoney.com/a/202612043947680782.html"
         },
         {
-          "name": "新华社 · 恒指收盘",
-          "url": "https://www.cs.com.cn/gppd/ggzx/2026/12/03/detail_2026120310056445.html"
+          "name": "信报 · 收市指数及行情时点",
+          "url": "https://stock360.hkej.com/quotePlus/09926"
         }
       ],
       "focus": [
         {
-          "title": "临床研究进展与获批仍是两步",
-          "date": "2026-12-03",
-          "fact": "康方生物3日收涨10.82%。合作方Summit在11月30日披露HARMONi-3鳞癌队列无进展生存期主要终点阳性；该旧消息为经营背景，不是3日新获批。",
-          "plain": "试验终点达到要求，不等于药物在所有市场获批，也不等于所有患者必然受益。",
-          "watch": "分析：后续看完整数据、总生存期成熟度与监管沟通，不由股价反推审批结果。",
-          "source": "https://www.smmttx.com/news/press-releases/news-details/2026/Ivonescimab-Plus-Chemo-Demonstrates-Statistically-Significant--Clinically-Meaningful-PFS-Improvement-Compared-to-Pembrolizumab-Plus-Chemo-in-1L-Squamous-NSCLC-Reducing-Risk-of-Disease-Progression-or-Death-by-30--Improving-Median-PFS-by-4-0-Months/default.aspx"
+          "title": "港股成长定价：技术亮相不等于利润兑现",
+          "date": "2026-12-04",
+          "fact": "4日恒指、恒生科技与国企指数分别跌1.17%、1.38%、0.97%。MiniMax日线收155.40港元、涨17.19%；公司官网同日列出M4模型介绍。",
+          "plain": "分析：市场可以先交易产品能力与未来商业化预期，收入兑现却需要用户、付费和成本管理；并非所有科技公司同步上涨。",
+          "watch": "模型实际收费使用、推理成本与财报披露；技术指标不替代订单、利润和现金流。",
+          "source": "https://www.minimax.io/blog/m4"
         }
       ],
       "lesson": {
-        "title": "港股没有A股式每日涨跌停",
-        "text": "港股波动调节机制VCM针对特定证券与参考价触发冷静期，不等于每日固定涨跌停。本期未核验个股VCM触发记录；南向成交总额也不等于净买入金额。"
+        "title": "VCM不是A股式日涨跌停",
+        "text": "港股没有A股式普遍固定每日涨跌停。VCM是特定证券围绕参考价触发的波动调节机制，不等于最终封板；是否触发要查交易所记录，本期不作未经核验的判断。"
       },
       "extraLesson": {
-        "title": "同一家公司，A股和H股为什么价格不同？",
-        "text": "交易币种、投资者结构、供需和交易制度可能不同，A/H价格不保证相同，也不能只比较两个数字就判断贵便宜。港元价格换算人民币时还涉及汇率、费用与具体产品安排；恒生指数、恒生科技和国企指数的选样范围也不同。"
+        "title": "港元回报、A/H价差与南向口径",
+        "text": "人民币计价的实际回报还受港元兑人民币汇率影响。A/H价差不能直接当成无风险套利，须考虑交易机制、成本和可交割条件；南向成交额、买入额与净买入是不同概念，本期未完整核验，不填。"
       },
       "representatives": [
         {
           "direction": "up",
-          "name": "康方生物",
-          "ticker": "09926.HK",
-          "price": "89.60",
-          "change": 10.82,
-          "market": "香港 · 创新药",
+          "name": "MiniMax",
+          "ticker": "00100.HK",
+          "price": "155.40",
+          "change": 17.19,
           "currency": "港元",
+          "market": "香港 · AI大模型",
           "session": "Asia/Hong_Kong · 港元 · 常规收市（含收市竞价）",
-          "tradeDate": "2026-12-03",
-          "selection": "医药事件有合作方原始披露，能说明临床证据、监管与商业化之间的距离。",
+          "selection": "与模型发布有公司原始材料，能观察技术能力、算力成本和收费转化。采用历史收市数据，不采用与日线不符的新闻标题涨幅。",
           "facts": [
-            "3日收89.60港元，涨10.82%。",
-            "合作方11月30日披露相关全球III期研究主要终点结果；不是3日新增批准。"
+            "4日日线收155.40港元，上涨17.19%；不使用部分报道标题中的更大涨幅。",
+            "公司官网4日发布M4模型介绍及相关技术文章；未据此确认当日新增收入或客户合同。"
           ],
-          "cause": "分析：临床证据可能改善后续合作与商业化预期，但不能确认单日全部涨幅来源。",
+          "cause": "分析：产品能力进展可能提高商业化预期，但无法确认发布时间与盘中每段行情的因果关系；单日上涨也可能包含交易情绪。",
           "logic": [
-            "试验数据支持进一步监管沟通",
-            "监管和商业安排决定可进入的市场",
-            "实际销售仍受准入、支付与竞争影响"
+            "模型能力决定可服务的任务范围",
+            "开发者采用和付费调用形成收入机会",
+            "推理算力、获客和研发成本决定增长能否变成利润"
           ],
-          "plain": "像闯过一道考试，离拿证和找到工作仍有其他步骤。",
-          "watch": "完整研究、后续监管公告和商业化安排。",
-          "boundary": "不把PFS改善等同总生存期已经证实，也不作个体治疗建议。",
+          "plain": "像新开一家更能干的工作室，作品集更亮眼，还需要有人持续下单并支付足够费用。",
+          "watch": "付费调用、客户留存、单位推理成本、收入与经营现金流；以正式披露为准。",
+          "boundary": "模型参数和测试成绩不等于商业收益；本期不核定公司所称行业排名，也不推算未披露订单或估值。",
+          "limitStatus": "港股不套用A股日涨停；本期未核验VCM触发记录。",
           "sources": [
             {
-              "name": "3日收盘",
-              "url": "https://hk.stockstar.com/RB2026120300035501.shtml"
+              "name": "英为财情 · 历史日线",
+              "url": "https://cn.investing.com/equities/minimax-group-inc-historical-data"
             },
             {
-              "name": "合作方11月30日原始披露",
-              "url": "https://www.smmttx.com/news/press-releases/news-details/2026/Ivonescimab-Plus-Chemo-Demonstrates-Statistically-Significant--Clinically-Meaningful-PFS-Improvement-Compared-to-Pembrolizumab-Plus-Chemo-in-1L-Squamous-NSCLC-Reducing-Risk-of-Disease-Progression-or-Death-by-30--Improving-Median-PFS-by-4-0-Months/default.aspx"
+              "name": "公司M4模型原文",
+              "url": "https://www.minimax.io/blog/m4"
             }
           ],
-          "limitStatus": "不套用A股日涨跌停概念；本期未独立核验本地波动暂停／限幅触发记录。"
+          "tradeDate": "2026-12-04"
         },
         {
           "direction": "down",
-          "name": "中际旭创H股",
-          "ticker": "03308.HK",
-          "price": "567.00",
-          "change": -3.65,
-          "market": "香港 · 光通信",
+          "name": "康方生物",
+          "ticker": "09926.HK",
+          "price": "86.85",
+          "change": -3.07,
           "currency": "港元",
+          "market": "香港 · 创新药",
           "session": "Asia/Hong_Kong · 港元 · 常规收市（含收市竞价）",
-          "tradeDate": "2026-12-03",
-          "selection": "A/H同公司同日走势可对照，但币种和市场不同，不直接比较价格高低。",
+          "selection": "有明确收市记录和合作方临床披露，适合区分已知好消息、后续研发风险与股价波动。",
           "facts": [
-            "3日H股收567港元，下跌3.65%。",
-            "3日披露的回购事项涉及2日在深交所购回A股10.11万股；不是H股当日买入。"
+            "4日含收市竞价的记录收86.85港元，下跌3.07%。",
+            "合作方11月30日披露依沃西相关全球III期研究主要终点结果；属于此前背景，不是4日新获批。"
           ],
-          "cause": "分析：成长资产估值波动可能带来压力；回购记录与价格下跌并存，不能把回购当作价格托底承诺。",
+          "cause": "分析：创新药定价受临床进度、商业化和风险偏好影响；好数据之后仍可能波动，本期未核验到4日新增负面临床公告，不能认定因试验失败下跌。",
           "logic": [
-            "回购改变现金与股本安排",
-            "经营价值仍要看交付及盈利",
-            "两地供需与币种可以使A/H股变化不同"
+            "临床证据影响监管沟通与合作预期",
+            "监管批准、准入和支付影响可服务市场",
+            "实际销售还取决于竞争、推广和成本，不能一步跨到利润"
           ],
-          "plain": "同一品牌在两个市场交易，买卖人群不同，价签不会总同步。",
-          "watch": "正式回购进度、股本变动与后续经营数据。",
-          "boundary": "回购数据来自披露转述，不推算未来回购规模或未披露资金动机。",
+          "plain": "像通过一场考试，后续还有拿证、入职和持续工作的关卡；考试成绩好也不意味着估价每天上升。",
+          "watch": "完整研究数据、监管公告、适应症及销售安排，区分PFS与总生存期。",
+          "boundary": "不把股价回落直接归为主力获利了结，不将PFS改善等同已证实总生存期改善。",
+          "limitStatus": "不套用A股跌停概念；VCM是否触发未独立核验。",
           "sources": [
             {
-              "name": "收盘及回购披露转述",
-              "url": "https://stock.stockstar.com/RB2026120300032259.shtml"
+              "name": "证券之星 · 4日收市",
+              "url": "https://hk.stockstar.com/RB2026120400036657.shtml"
             },
             {
-              "name": "公司经营背景三季报",
-              "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225643953.PDF"
+              "name": "合作方11月30日原文",
+              "url": "https://www.smmttx.com/news/press-releases/news-details/2026/Ivonescimab-Plus-Chemo-Demonstrates-Statistically-Significant--Clinically-Meaningful-PFS-Improvement-Compared-to-Pembrolizumab-Plus-Chemo-in-1L-Squamous-NSCLC-Reducing-Risk-of-Disease-Progression-or-Death-by-30--Improving-Median-PFS-by-4-0-Months/default.aspx"
             }
           ],
-          "limitStatus": "不套用A股日涨跌停概念；本期未独立核验本地波动暂停／限幅触发记录。"
+          "tradeDate": "2026-12-04"
         }
       ]
     },
@@ -282,69 +282,135 @@
       "id": "us-stocks",
       "name": "美股重点",
       "label": "UNITED STATES / MAIN FOCUS",
-      "lead": "标普与纳斯达克综合小涨，道指回落；个股盘中缓存未冒充收盘。",
-      "tradingDate": "2026-12-03",
-      "session": "America/New_York · 美元 · 16:00 EST常规收盘（UTC−5）",
+      "lead": "科技权重拖累指数，零售股逆势小涨；就业数据、盈利预期与估值要分别看。",
+      "tradingDate": "2026-12-04",
+      "session": "America/New_York · 美元 · 16:00 EST常规收盘（北京时间12月5日05:00）",
       "indices": [
         {
-          "name": "标普500（媒体约数涨幅）",
+          "name": "标普500",
           "code": "SPX",
-          "close": "7,405.98",
-          "change": 0.1,
-          "date": "2026-12-03",
-          "source": "https://apnews.com/article/0db2db40f8cd6c091c4a099bd5dea407"
+          "close": "7,297.07",
+          "change": -1.47,
+          "date": "2026-12-04",
+          "source": "https://apnews.com/article/3bc4ddd96bd53fd0f3b81dafae86ad06"
         },
         {
-          "name": "纳斯达克综合（媒体约数涨幅）",
+          "name": "纳斯达克综合",
           "code": "IXIC",
-          "close": "24,773.02",
-          "change": 0.3,
-          "date": "2026-12-03",
-          "source": "https://apnews.com/article/0db2db40f8cd6c091c4a099bd5dea407"
+          "close": "24,186.78",
+          "change": -2.37,
+          "date": "2026-12-04",
+          "source": "https://apnews.com/article/3bc4ddd96bd53fd0f3b81dafae86ad06"
         },
         {
-          "name": "道琼斯（媒体约数涨幅）",
-          "code": "DJIA",
-          "close": "51,156.87",
-          "change": -0.2,
-          "date": "2026-12-03",
-          "source": "https://apnews.com/article/0db2db40f8cd6c091c4a099bd5dea407"
+          "name": "道琼斯工业平均",
+          "code": "DJI",
+          "close": "50,760.79",
+          "change": -0.77,
+          "date": "2026-12-04",
+          "source": "https://apnews.com/article/3bc4ddd96bd53fd0f3b81dafae86ad06"
         }
       ],
       "sources": [
         {
-          "name": "美联社 · 3日常规收盘",
-          "url": "https://apnews.com/article/0db2db40f8cd6c091c4a099bd5dea407"
+          "name": "美联社 · 4日常规收盘点位",
+          "url": "https://apnews.com/article/3bc4ddd96bd53fd0f3b81dafae86ad06"
+        },
+        {
+          "name": "东方财富 · 收盘涨跌幅交叉核对",
+          "url": "https://finance.eastmoney.com/a/202612053948189077.html"
         }
       ],
       "focus": [
         {
-          "title": "科技预期与利率预期同时影响定价",
-          "date": "2026-12-03",
-          "fact": "标普与纳斯达克综合收涨，道指收跌。同期美国劳工部公布初请18.1万人，统计周截至11月28日。",
-          "plain": "不同指数的成分不同；就业数字影响利率预期，但不能据此确认当天价格的唯一原因。",
-          "watch": "分析：持续核对财报、AI资本开支现金回流及后续劳动市场数据。",
-          "source": "https://www.dol.gov/sites/dolgov/files/OPA/newsreleases/ui-claims/20261749.pdf"
+          "title": "科技回撤与就业放缓同日发生，不能用一个故事解释全部",
+          "date": "2026-12-04",
+          "fact": "4日标普500收7297.07，纳斯达克综合收24186.78，道指收50760.79；BLS同日公布11月非农减少6000个、基本不变。两项事实不等于已确认每笔交易的原因。",
+          "plain": "分析：利率预期会影响折现率，企业盈利预期则影响未来现金流；AI投入能否产生回报，也是定价变量。",
+          "watch": "公司正式财报、客户资本开支与后续就业修订。媒体对披露延迟等说法尚未取得公司原文核验，本期不作为确定事实。",
+          "source": "https://apnews.com/article/3bc4ddd96bd53fd0f3b81dafae86ad06"
         }
       ],
       "lesson": {
-        "title": "纳斯达克综合 ≠ 纳斯达克100",
-        "text": "两者选样范围与编制规则不同，不能混用涨跌幅。本页记录的是纳斯达克综合指数。理解美股还要区分常规交易与盘前盘后：订单、流动性和价格可能不同。"
+        "title": "权重股下跌，不代表多数股票都跌",
+        "text": "市值加权指数中，少数大公司波动就能明显影响整体指数。市场广度说的是上涨或下跌的股票数量，和加权指数方向并非总相同，不能由纳指跌幅推算每只股票的跌幅。"
       },
       "extraLesson": {
-        "title": "财报“不错”，股价为什么也会跌？",
-        "text": "股价会比较实际结果与市场此前的预期，还会考虑未来指引和估值。赚得比去年多，不一定超过大家已经计入价格的期待。这是理解定价的角度，不能据此预测某只股票。"
+        "title": "常规、盘后与隔夜行情分开",
+        "text": "本页用12月4日16:00 EST常规收盘。随后盘后价或7日新出现的隔夜报价，属于不同交易时段、流动性和信息条件，不混入这次09:00基准；纳斯达克综合也不能替换成纳斯达克100。"
       },
       "representatives": [
         {
           "direction": "up",
-          "status": "unavailable",
-          "reason": "本期重新检索CrowdStrike、NVIDIA等案例，但个股历史页仍返回12月3日12:51—13:31 EST盘中缓存，缺少可充分核验的16:00常规收盘与完整事件证据。宁缺毋滥，本方向暂缺；不沿用旧交易日代表。"
+          "name": "沃尔玛（Walmart）",
+          "ticker": "WMT",
+          "price": "126.76",
+          "change": 0.57,
+          "currency": "美元",
+          "market": "美国 · Nasdaq · 综合零售",
+          "session": "America/New_York · 美元 · 16:00 EST常规收盘（北京时间12月5日05:00）",
+          "selection": "大型零售商在科技股回撤时上涨，可对照消费需求与AI资本开支的不同盈利路径。",
+          "facts": [
+            "4日16:00 EST常规收盘126.76美元，上涨0.57%；未使用127.00美元的盘后报价。",
+            "公司11月19日公布FY2027第三季度业绩，属于原有经营背景，不是4日新增财报。"
+          ],
+          "cause": "分析：基本消费、全渠道服务与会员收入可能提供不同于高成长科技的盈利特征；不能由单日相对表现确认资金从科技流入零售。",
+          "logic": [
+            "顾客购物频次与客单价形成商品销售",
+            "配送、会员和广告影响收入结构",
+            "采购效率与履约成本决定销售能否转化为利润"
+          ],
+          "plain": "像每天都有人买日用品的超市，营业额重要，也要算仓储、配送和人工账。",
+          "watch": "可比销售、会员续费、线上履约成本、经营利润率及后续正式业绩。",
+          "boundary": "未核验4日独立新增公司催化；所谓防御属性不保证股价上涨，也不保证不受消费放缓影响。",
+          "limitStatus": "美股不适用A股式日涨跌停；本期未核验个股波动暂停记录。",
+          "sources": [
+            {
+              "name": "Stock Analysis · 常规收盘日线",
+              "url": "https://stockanalysis.com/stocks/wmt/history/"
+            },
+            {
+              "name": "公司11月19日季度业绩",
+              "url": "https://stock.walmart.com/sec-filings/all-sec-filings/content/0000104169-26-000168/earningsreleasefy27q3.htm"
+            }
+          ],
+          "tradeDate": "2026-12-04"
         },
         {
           "direction": "down",
-          "status": "unavailable",
-          "reason": "本期重新检索CrowdStrike、NVIDIA等案例，但个股历史页仍返回12月3日12:51—13:31 EST盘中缓存，缺少可充分核验的16:00常规收盘与完整事件证据。宁缺毋滥，本方向暂缺；不沿用旧交易日代表。"
+          "name": "英伟达（NVIDIA）",
+          "ticker": "NVDA",
+          "price": "138.81",
+          "change": -7.81,
+          "currency": "美元",
+          "market": "美国 · Nasdaq · AI芯片",
+          "session": "America/New_York · 美元 · 16:00 EST常规收盘（北京时间12月5日05:00）",
+          "selection": "重要AI基础设施供应商，明显回撤对加权指数和产业预期具有代表性；不宣称跌幅第一。",
+          "facts": [
+            "4日16:00 EST常规收盘138.81美元，下跌7.81%；盘后133.62美元不作本次收盘。",
+            "公司11月17日公布FY2027第三季度业绩，报告期截至10月25日，收入1158亿美元；这是既有财报，不是4日新订单。"
+          ],
+          "cause": "分析：AI投入回报、未来增速及估值担忧可能压低愿付倍数，强劲的历史收入并不能消除这些风险。未取得公司4日新增负面事项原文，不能把媒体说法直接认定为公司事实。",
+          "logic": [
+            "客户建设AI基础设施形成芯片采购需求",
+            "交付与验收影响收入确认，客户回报影响后续预算",
+            "即使收入增长，增长预期或估值倍数下调仍可使股价下跌"
+          ],
+          "plain": "像给大型工地卖设备，上一季卖得好，也要看客户下一轮是否继续扩建，以及设备到底赚不赚钱。",
+          "watch": "正式监管披露、客户资本开支、订单交付、毛利率与经营现金流。",
+          "boundary": "不推测未披露的订单取消、资金动机或财务违规；不能用一次下跌证明AI需求已经消失。",
+          "limitStatus": "美股不适用A股跌停；未核验LULD波动暂停记录。",
+          "sources": [
+            {
+              "name": "Stock Analysis · 4日常规日线",
+              "url": "https://stockanalysis.com/stocks/nvda/history/?period=daily"
+            },
+            {
+              "name": "公司FY2027 Q3原文",
+              "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/"
+            }
+          ],
+          "tradeDate": "2026-12-04"
         }
       ]
     },
@@ -352,130 +418,154 @@
       "id": "global-stocks",
       "name": "其他海外市场",
       "label": "GLOBAL / CONTEXT",
-      "lead": "日本上涨与零售龙头下跌并存；欧洲报道显示小幅上涨，但精确点位多源不一致，本期不列欧洲指数数值。",
-      "tradingDate": "2026-12-03",
-      "session": "日本：Asia/Tokyo · 日元 · 15:30常规收盘；欧洲：当地12月3日收盘核验中",
+      "lead": "日本指数明显回落，欧洲收盘分化；代表股采用东京同日收盘，避免不同市场错位归因。",
+      "tradingDate": "2026-12-04",
+      "session": "日本 Asia/Tokyo · 日元 · 15:30收盘；英国 Europe/London · 英镑、德国 Europe/Berlin · 欧元 · 当地常规收盘；指数单位为点",
       "indices": [
         {
           "name": "日经225",
           "code": "N225",
-          "close": "61,609.90",
-          "change": 1.61,
-          "date": "2026-12-03",
-          "source": "https://s.kabutan.jp/news/n202612030863/"
+          "close": "59,944.73",
+          "change": -2.7,
+          "date": "2026-12-04",
+          "source": "https://www.iwaicosmo.co.jp/investment/market/20261204.html"
         },
         {
           "name": "TOPIX",
           "code": "TOPIX",
-          "close": "3,985.45",
-          "change": 1.74,
-          "date": "2026-12-03",
-          "source": "https://s.kabutan.jp/news/n202612030863/"
+          "close": "3,916.37",
+          "change": -1.73,
+          "date": "2026-12-04",
+          "source": "https://www.iwaicosmo.co.jp/investment/market/20261204.html"
+        },
+        {
+          "name": "德国DAX",
+          "code": "DAX",
+          "close": "25,917.05",
+          "change": 0.4,
+          "date": "2026-12-04",
+          "source": "https://webnewslt1.pobo.net.cn/DATA/STOCK/6837973.HTML"
+        },
+        {
+          "name": "英国富时100",
+          "code": "FTSE",
+          "close": "10,976.26",
+          "change": 0.46,
+          "date": "2026-12-04",
+          "source": "https://webnewslt1.pobo.net.cn/DATA/STOCK/6837973.HTML"
         }
       ],
       "sources": [
         {
-          "name": "株探 · 日经和TOPIX收盘",
-          "url": "https://s.kabutan.jp/news/n202612030863/"
+          "name": "岩井Cosmo证券 · 日本4日收盘",
+          "url": "https://www.iwaicosmo.co.jp/investment/market/20261204.html"
         },
         {
-          "name": "岩井证券 · 3日东京收评",
-          "url": "https://www.iwaicosmo.co.jp/investment/market/"
+          "name": "博易资讯 · 欧洲4日收盘",
+          "url": "https://webnewslt1.pobo.net.cn/DATA/STOCK/6837973.HTML"
+        },
+        {
+          "name": "加拿大中文电台 · 欧洲同日方向核对",
+          "url": "https://am1430.com/news_detail.php?i=152915"
         }
       ],
       "focus": [
         {
-          "title": "权重不同，个股下跌不阻止指数上涨",
-          "date": "2026-12-03",
-          "fact": "日经225涨977.17点至61,609.90，TOPIX涨68.35点至3,985.45。迅销同日下跌7.60%。",
-          "plain": "其他成分股的上涨可以抵消某一大公司下跌，指数并非每只股票的平均体验。",
-          "watch": "分析：关注企业实际经营与汇率；欧洲只保留方向观察，点位未交叉确认不补造。",
-          "source": "https://s.kabutan.jp/news/n202612030863/"
+          "title": "日本与欧洲并不同步，先核对当地交易日",
+          "date": "2026-12-04",
+          "fact": "4日日经225跌2.70%，TOPIX跌1.73%；同一当地交易日，德国DAX涨0.40%，英国富时100涨0.46%。部分北京时间4日早报仍是欧洲3日数据，本期已剔除。",
+          "plain": "分析：地区产业结构、汇率和交易时段不同，不宜用一个美国收盘结果解释此前已经结束的日本交易。",
+          "watch": "行业权重、汇率、后续公司公告；海外持仓的人民币回报还需考虑汇率和费用。",
+          "source": "https://www.iwaicosmo.co.jp/investment/market/20261204.html"
         }
       ],
       "lesson": {
-        "title": "除息下跌与总回报",
-        "text": "分红权利从股票中分离后，价格可能调整。判断投资结果，要连同持有者有权获得的股息看总回报，还要考虑税费、时点及其他市场波动；除息也不保证股价很快填回。"
+        "title": "指数点位、币种与实际回报",
+        "text": "指数点位是按各自规则计算的标尺，不能把日本六万点与欧洲两万点直接比较贵便宜；比较涨跌要统一交易日。持有海外资产，人民币回报还受当地股价、汇率及税费共同影响。"
       },
       "representatives": [
         {
           "direction": "up",
-          "name": "爱德万测试（Advantest）",
-          "ticker": "6857.T",
-          "price": "29,680",
-          "change": 6.53,
+          "name": "丰田汽车（Toyota）",
+          "ticker": "7203.T",
+          "price": "3,474",
+          "change": 0.78,
           "currency": "日元",
-          "market": "日本 · 东京Prime",
-          "session": "Asia/Tokyo · 15:30常规收盘",
-          "tradeDate": "2026-12-03",
-          "selection": "半导体测试设备龙头，能用正式半年报解释需求到设备业绩的传导；不宣称日本涨幅第一。",
+          "market": "日本 · 东京Prime · 汽车",
+          "session": "Asia/Tokyo · 日元 · 15:30常规收盘",
+          "selection": "大型整车企业在日本指数走弱时上涨，适合对照制造业销量、产品结构与汇率的盈利传导。",
           "facts": [
-            "12月3日常规收盘29,680日元，上涨6.53%。",
-            "公司10月28日披露半年经营数据，作为原有背景，不是3日新订单。"
+            "4日15:30东京收盘3474日元，上涨0.78%，不同于美国ADR的涨幅。",
+            "公司11月5日披露截至9月的半年度业绩，11月27日发布10月产销数据；这些都是此前背景，不是4日新增业绩。"
           ],
-          "cause": "分析：半导体设备预期与风险偏好可能支持定价，但未核验当天独立新增订单。",
+          "cause": "分析：产品组合、成本与汇率预期共同影响制造商估值，但未核验4日独立新增催化，不能直接确认因日元贬值上涨。",
           "logic": [
-            "复杂芯片生产需测试环节验证质量",
-            "测试强度与客户扩产可能带来设备需求",
-            "订单转收入和回款仍受交付周期、客户资本开支影响"
+            "车型需求与产能决定交付数量",
+            "产品组合和采购生产效率影响单车利润",
+            "海外利润折算、关税和成本变化共同影响报表表现"
           ],
-          "plain": "芯片像考生，测试设备是考场；考生更多、更复杂可能增加考场需求，但预订还要变成实际交付。",
-          "watch": "后续订单、客户资本开支、交付与汇率影响；分清需求预测和已确认收入。",
-          "boundary": "不能把美国27日稍后才收盘的行情说成日本同日早先收盘的确定原因。",
-          "limitStatus": "日本有独立价格限制制度，不能套用A股10%或20%；本期未核验触及日限幅。",
+          "plain": "像跨国卖车的大店，卖了几辆之外，还要算每辆赚多少、运输成本和换汇后的金额。",
+          "watch": "正式月度销量、混动车型结构、单车利润、成本与汇率披露。",
+          "boundary": "不把ADR与东京普通股价格直接比较，也不把旧业绩当作当天消息；上涨不能证明全部汽车需求改善。",
+          "limitStatus": "日本有独立每日价格限制；本期未核验触及限幅，不套用A股10%或20%。",
           "sources": [
             {
-              "name": "3日日线",
-              "url": "https://finance.stockweather.co.jp/contents/stockdetail.aspx?cntcode=JP&contents=1&exctype=000&skubun=1&stkcode=6857"
+              "name": "野村证券 · 东京收盘时点",
+              "url": "https://quote.nomura.co.jp/nomura/cgi-bin/parser.pl?QCODE=7203%2FT&TEMPLATE=nomura_tp_kabu_01"
+            },
+            {
+              "name": "丰田11月5日业绩",
+              "url": "https://pressroom.toyota.com/tmc-announces-april-through-september-2026-financial-results/"
+            },
+            {
+              "name": "丰田11月27日产销发布",
+              "url": "https://global.toyota/en/company/profile/production-sales-figures/202610.html"
+            }
+          ],
+          "tradeDate": "2026-12-04"
+        },
+        {
+          "direction": "down",
+          "name": "爱德万测试（Advantest）",
+          "ticker": "6857.T",
+          "price": "27,950",
+          "change": -5.83,
+          "currency": "日元",
+          "market": "日本 · 东京Prime · 半导体测试",
+          "session": "Asia/Tokyo · 日元 · 15:30常规收盘",
+          "selection": "芯片测试设备的重要企业，能说明资本开支预期如何影响设备供应商；与丰田形成产业路径对照。",
+          "facts": [
+            "4日东京收盘27950日元，较3日29680日元下跌1730日元，约5.83%。",
+            "公司10月28日披露半年经营情况，为既有背景，不代表4日新增订单。"
+          ],
+          "cause": "分析：芯片测试强度与客户扩产影响设备需求，成长估值和风险偏好变化也会影响股价；本期未核验当天独立新增订单事件。",
+          "logic": [
+            "更复杂芯片可能需要更多测试",
+            "客户预算和扩产将需求转为设备订单",
+            "交付周期、收入确认与汇率共同影响利润兑现"
+          ],
+          "plain": "芯片像考生，测试设备像考场；大家调整对未来考生数量的预期，会先影响考场的估价。",
+          "watch": "订单、客户资本开支、设备交付、毛利率与日元变动。",
+          "boundary": "不能把美国4日稍后收盘的结果当成日本4日早先下跌的确定原因，未披露砍单不得补写。",
+          "limitStatus": "日本独立限幅规则不同于A股；未核验本日触及价格限制。",
+          "sources": [
+            {
+              "name": "Monex证券 · 历史日线",
+              "url": "https://stocks.monex.co.jp/6857.T/historical"
             },
             {
               "name": "公司经营回顾",
               "url": "https://www.advantest.com/en/investors/financial-highlights/review/"
             }
-          ]
-        },
-        {
-          "direction": "down",
-          "name": "迅销（Fast Retailing）",
-          "ticker": "9983.T",
-          "price": "79,000",
-          "change": -7.6,
-          "market": "日本 · 东京Prime",
-          "currency": "日元",
-          "session": "Asia/Tokyo · 15:30常规收盘",
-          "tradeDate": "2026-12-03",
-          "selection": "零售龙头逆指数下跌，适合讨论月度经营披露与预期差。",
-          "facts": [
-            "3日收79,000日元，下跌7.60%。",
-            "公司官方档案显示2日发布11月国内优衣库销售速報；本期未完整核验分项数据，不填写增速。"
           ],
-          "cause": "分析：月度销售与市场预期的比较可能影响估值；缺乏完整分项与预期数据，不能确认跌幅由哪个经营因素造成。",
-          "logic": [
-            "客流、客单价影响销售",
-            "折扣和商品成本影响利润",
-            "市场比较实际结果与预期，再调整估值"
-          ],
-          "plain": "门店多卖几件衣服，不代表折扣后赚得更多；更不保证超过大家的期待。",
-          "watch": "完整月度公告、利润率、海外业务与汇率。",
-          "boundary": "不能从价格下跌反推销售下降；不编造11月销售增速。",
-          "sources": [
-            {
-              "name": "3日日线",
-              "url": "https://finance.stockweather.co.jp/contents/stockdetail.aspx?cntcode=JP&contents=2&exctype=01&ptype=D&skubun=1&stkcode=9983"
-            },
-            {
-              "name": "公司12月2日发布档案",
-              "url": "https://www.fastretailing.com/jp/ir/news/2026.html"
-            }
-          ],
-          "limitStatus": "不套用A股日涨跌停概念；本期未独立核验本地波动暂停／限幅触发记录。"
+          "tradeDate": "2026-12-04"
         }
       ]
     }
   ],
   "timing": {
-    "text": "北京时间12月4日09:00之前，A股、港股、日本及美国最近完成常规交易日均为12月3日。美股本期为纽约16:00 EST常规收盘（北京时间4日05:00），不沿用上期感恩节提前收盘安排。港股含收市竞价；日本15:30 JST。",
+    "text": "每日北京时间09:00，以各市场最近已完成的常规交易日为准。12月7日周一早上，本期A股、港股、日本、欧洲及美股均回看12月4日；美股16:00 EST对应北京时间5日05:00。美国已进入冬令时，不能固定用夏令时04:00换算。7日亚洲盘中及美国隔夜交易不属于该基准。各市场节假日分别核对，不用中国交易日替代海外交易日。",
     "source": "https://www.nyse.com/markets/hours-calendars"
   },
-  "representativePolicy": "按资料可靠性、市场影响与行业解释价值选择，不宣称涨跌排名第一。分析不是已证实的资金动机；缺乏完整证据的方向使用空缺说明。"
+  "representativePolicy": "每个区域各选上涨、下跌一只，综合影响力、行业代表性及证据可靠性；不是全市场涨跌排名。股价事实与原因分析分开，旧公告明确标注，未确认的买卖动机不作事实。"
 }
