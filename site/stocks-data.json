@@ -1,62 +1,62 @@
 {
-  "updated": "2026-12-11",
-  "note": "北京时间12月11日14:20复核。A股、港股、美股最近完成交易日更新至12月10日；日本与欧洲指数的12月10日收盘点位未独立核验，保留12月8日原数据并注明待核。个股代表只在有可核验公司事件与收盘方向时更新；其余方向显示待核，不沿用旧案例冒充当日。",
+  "updated": "2026-12-14",
+  "note": "截至北京时间12月14日09:00。周一尚无本地市场收盘；A股、港股、美股以最近完成的12月11日常规交易日收盘为准。日本及欧洲12月11日收盘的逐项点位未能在同一可信数据源核齐，暂保留12月8日已核数据并注明日期，避免填入冲突报价。代表股仅在行情与公司事件可核验时列示；其余方向标为暂无可靠案例。",
   "markets": [
     {
       "id": "a-shares",
       "name": "A股观察",
       "label": "CHINA / A-SHARES",
-      "lead": "主要指数收涨，上涨家数占多；关注广度和成交质量。",
-      "tradingDate": "2026-12-10",
+      "lead": "12月11日四项主要指数齐跌；行情更新到最近完成的周五收盘。",
+      "tradingDate": "2026-12-11",
       "session": "Asia/Shanghai · 人民币 · 15:00收盘",
       "indices": [
         {
           "name": "上证指数",
           "code": "000001",
-          "close": "3,652.71",
-          "change": 0.49,
-          "date": "2026-12-10",
-          "source": "https://news.10jqka.com.cn/20261210/c682743424.shtml"
+          "close": "3,629.10",
+          "change": -0.65,
+          "date": "2026-12-11",
+          "source": "https://news.10jqka.com.cn/20261211/c682790217.shtml"
         },
         {
           "name": "深证成指",
           "code": "399001",
-          "close": "10,795.10",
-          "change": 1.2,
-          "date": "2026-12-10",
-          "source": "https://news.10jqka.com.cn/20261210/c682743424.shtml"
+          "close": "10,684.36",
+          "change": -1.03,
+          "date": "2026-12-11",
+          "source": "https://news.10jqka.com.cn/20261211/c682790217.shtml"
         },
         {
           "name": "创业板指",
           "code": "399006",
-          "close": "2,339.31",
-          "change": 1.52,
-          "date": "2026-12-10",
-          "source": "https://news.10jqka.com.cn/20261210/c682743424.shtml"
+          "close": "2,316.96",
+          "change": -0.96,
+          "date": "2026-12-11",
+          "source": "https://news.10jqka.com.cn/20261211/c682790217.shtml"
         },
         {
           "name": "沪深300",
           "code": "000300",
-          "close": "4,016.95",
-          "change": 0.53,
-          "date": "2026-12-10",
-          "source": "https://news.10jqka.com.cn/20261210/c682743424.shtml"
+          "close": "3,989.75",
+          "change": -0.68,
+          "date": "2026-12-11",
+          "source": "https://news.10jqka.com.cn/20261211/c682790217.shtml"
         }
       ],
       "sources": [
         {
-          "name": "同花顺金融研究中心·A股收盘综述（第三方行情报道）",
-          "url": "https://news.10jqka.com.cn/20261210/c682743424.shtml"
+          "name": "同花顺金融研究中心·A股12月11日收盘复盘（第三方行情报道）",
+          "url": "https://news.10jqka.com.cn/20261211/c682790217.shtml"
         }
       ],
       "focus": [
         {
-          "title": "12月10日主要指数收涨",
-          "date": "2026-12-10",
-          "fact": "收盘综述列示上证+0.49%、深证成指+1.20%、创业板+1.52%、沪深300+0.53%；并列示4625只上涨、760只下跌、118只持平。涨跌家数为来源报道口径。",
-          "plain": "指数收涨且上涨家数更多，但个股和行业仍有差异。",
-          "watch": "继续对照指数权重、市场广度、成交规模与正式公告；不把一日变化外推成趋势。",
-          "source": "https://news.10jqka.com.cn/20261210/c682743424.shtml"
+          "title": "12月11日主要指数齐跌",
+          "date": "2026-12-11",
+          "fact": "同花顺金融研究中心收盘报道：上证指数3,629.10点（-0.65%）、深证成指10,684.36点（-1.03%）、创业板指2,316.96点（-0.96%）、沪深300为3,989.75点（-0.68%）。",
+          "plain": "大盘指数都收跌，但指数结果并不等于每只股票同幅度下跌。",
+          "watch": "这是第三方收盘报道；继续核对市场广度、成交与公司公告，不把一天走势外推为趋势。",
+          "source": "https://news.10jqka.com.cn/20261211/c682790217.shtml"
         }
       ],
       "lesson": {
@@ -66,69 +66,13 @@
       "representatives": [
         {
           "direction": "up",
-          "name": "华辰装备",
-          "ticker": "300809.SZ",
-          "price": "21.35",
-          "change": 20.01,
-          "currency": "人民币",
-          "market": "A股·创业板",
-          "session": "Asia/Shanghai · 人民币 · 15:00收盘",
-          "tradeDate": "2026-12-08",
-          "selection": "装备制造代表个案；分析：情绪或行业预期可能影响价格，明确公司催化未核验。",
-          "facts": [
-            "12月8日常规收盘 21.35 人民币，涨跌20.01%。",
-            "未核验当日可确认涨跌原因的新增公司公告。"
-          ],
-          "cause": "装备制造代表个案；分析：情绪或行业预期可能影响价格，明确公司催化未核验。",
-          "logic": [
-            "订单交付影响收入",
-            "毛利与产能影响利润",
-            "回款检验现金流"
-          ],
-          "plain": "公告、订单、毛利和应收账款。",
-          "watch": "收涨20.01%；触板/封板未核验。",
-          "boundary": "单日变化不代表长期趋势；媒体归因不等于公司公告，不宣称全市场涨跌第一。",
-          "sources": [
-            {
-              "name": "市场收盘报道",
-              "url": "https://finance.eastmoney.com/a/202612083950165732.html"
-            }
-          ],
           "status": "unavailable",
-          "reason": "12月10日未独立核实符合代表股标准的上涨/下跌个股完整收盘行情及公司事件；不沿用12月8日旧样本。"
+          "reason": "截至12月11日，未找到同时核实收盘方向、行情来源与可确认公司事件的代表股；不以单纯涨跌排行或旧样本代替。"
         },
         {
           "direction": "down",
-          "name": "宁德时代",
-          "ticker": "300750.SZ",
-          "price": "201.25",
-          "change": -2.21,
-          "currency": "人民币",
-          "market": "A股·创业板",
-          "session": "Asia/Shanghai · 人民币 · 15:00收盘",
-          "tradeDate": "2026-12-08",
-          "selection": "电池产业链代表；分析：供需、估值均可能影响波动，单因未证实。",
-          "facts": [
-            "12月8日常规收盘 201.25 人民币，涨跌-2.21%。",
-            "未核验当日可确认涨跌原因的新增公司公告。"
-          ],
-          "cause": "电池产业链代表；分析：供需、估值均可能影响波动，单因未证实。",
-          "logic": [
-            "出货形成收入",
-            "材料成本影响毛利",
-            "扩产影响现金流"
-          ],
-          "plain": "公告、出货、利用率、价格。",
-          "watch": "收跌2.21%；封板状态未核验。",
-          "boundary": "单日变化不代表长期趋势；媒体归因不等于公司公告，不宣称全市场涨跌第一。",
-          "sources": [
-            {
-              "name": "市场收盘报道",
-              "url": "https://finance.eastmoney.com/a/202612083950165732.html"
-            }
-          ],
           "status": "unavailable",
-          "reason": "12月10日未独立核实符合代表股标准的上涨/下跌个股完整收盘行情及公司事件；不沿用12月8日旧样本。"
+          "reason": "截至12月11日，未找到同时核实收盘方向、行情来源与可确认公司事件的代表股；不以单纯涨跌排行或旧样本代替。"
         }
       ]
     },
@@ -136,53 +80,57 @@
       "id": "hk-stocks",
       "name": "港股观察",
       "label": "HONG KONG / HK EQUITIES",
-      "lead": "恒指接近平收，恒生科技与国企指数小幅走高。",
-      "tradingDate": "2026-12-10",
-      "session": "Asia/Hong_Kong · 港元 · 16:00收盘",
+      "lead": "恒指下跌、恒生科技小幅上涨；以12月11日收市竞价完成后的官方指数值为准。",
+      "tradingDate": "2026-12-11",
+      "session": "Asia/Hong_Kong · 港元 · 16:00收盘（含收市竞价）",
       "indices": [
         {
           "name": "恒生指数",
           "code": "HSI",
-          "close": "22,424.43",
-          "change": -0.08,
-          "date": "2026-12-10",
-          "source": "https://www.hkex.com.hk/eng/stat/smstat/dayquot/d261210e.htm"
+          "close": "22,227.41",
+          "change": -0.88,
+          "date": "2026-12-11",
+          "source": "https://www.hsi.com.hk/zh-cn/indexes/all-indexes/index-details/?seriesCode=hsi"
         },
         {
           "name": "恒生科技指数",
           "code": "HSTECH",
-          "close": "3,549.10",
-          "change": 0.74,
-          "date": "2026-12-10",
-          "source": "https://www.hkex.com.hk/eng/stat/smstat/dayquot/d261210e.htm"
+          "close": "3,560.25",
+          "change": 0.31,
+          "date": "2026-12-11",
+          "source": "https://www.hsi.com.hk/zh-hk/indexes/all-indexes/index-details/?seriesCode=hstech"
         },
         {
           "name": "恒生中国企业指数",
           "code": "HSCEI",
-          "close": "7,541.41",
-          "change": 0.3,
-          "date": "2026-12-10",
-          "source": "https://www.hkex.com.hk/eng/stat/smstat/dayquot/d261210e.htm"
+          "close": "7,533.42",
+          "change": -0.11,
+          "date": "2026-12-11",
+          "source": "https://www.hangseng.com/investment/market-express/stock-quote/"
         }
       ],
       "sources": [
         {
-          "name": "香港交易所·每日证券报价",
-          "url": "https://www.hkex.com.hk/eng/stat/smstat/dayquot/d261210e.htm"
+          "name": "恒生指数公司·恒指详情",
+          "url": "https://www.hsi.com.hk/zh-cn/indexes/all-indexes/index-details/?seriesCode=hsi"
         },
         {
-          "name": "恒生指数公司·恒指详情",
-          "url": "https://www.hsi.com.hk/en-hk/indexes/all-indexes/index-details/?seriesCode=hsi"
+          "name": "恒生指数公司·恒生科技指数详情",
+          "url": "https://www.hsi.com.hk/zh-hk/indexes/all-indexes/index-details/?seriesCode=hstech"
+        },
+        {
+          "name": "恒生银行·指数行情（国企指数）",
+          "url": "https://www.hangseng.com/investment/market-express/stock-quote/"
         }
       ],
       "focus": [
         {
-          "title": "三项主要指数方向略有分化",
-          "date": "2026-12-10",
-          "fact": "港交所收市数据：恒指22,424.43点、跌0.08%；恒生科技3,549.10点、涨0.74%；国企指数7,541.41点、涨0.30%。",
-          "plain": "大盘基本持平，科技与国企指数略涨；指数篮子构成不同，方向不必一致。",
-          "watch": "关注港股通成交口径、成份股公告及汇率；成交总额与南向净买入不是同一数据。",
-          "source": "https://www.hkex.com.hk/eng/stat/smstat/dayquot/d261210e.htm"
+          "title": "恒指与科技指数方向分化",
+          "date": "2026-12-11",
+          "fact": "恒生指数公司页面列出恒指收22,227.41点、跌0.88%，恒生科技3,560.25点、涨0.31%；恒生银行行情页列出恒生中国企业指数7,533.42点、跌0.11%。",
+          "plain": "科技指数微涨，大盘与国企指数微跌，指数成份和权重不同。",
+          "watch": "观察成份公司公告与汇率；南向成交额、买入额与净买入不可混为一谈。",
+          "source": "https://www.hsi.com.hk/zh-cn/indexes/all-indexes/index-details/?seriesCode=hsi"
         }
       ],
       "lesson": {
@@ -196,71 +144,13 @@
       "representatives": [
         {
           "direction": "up",
-          "name": "腾讯控股",
-          "ticker": "00700.HK",
-          "price": "349.40",
-          "change": 3.01,
-          "currency": "港元",
-          "market": "港股·科技互联网",
-          "session": "Asia/Hong_Kong · 港元 · 含收市竞价",
-          "tradeDate": "2026-12-08",
-          "selection": "平台龙头；分析：科技预期影响定价，当日新增催化未核验。",
-          "facts": [
-            "12月8日常规收盘 349.40 港元，涨跌3.01%。",
-            "未核验当日可确认涨跌原因的新增公司公告。"
-          ],
-          "cause": "平台龙头；分析：科技预期影响定价，当日新增催化未核验。",
-          "logic": [
-            "游戏广告影响收入",
-            "云和AI投入影响成本",
-            "利润现金流检验兑现"
-          ],
-          "plain": "像扩建商场，收入与装修支出都要看。",
-          "watch": "分部收入、利润率、资本开支。",
-          "boundary": "单日变化不代表长期趋势；媒体归因不等于公司公告，不宣称全市场涨跌第一。",
-          "limitStatus": "无A股日涨停；VCM未核验。",
-          "sources": [
-            {
-              "name": "市场收盘报道",
-              "url": "https://www2.xinhuanet.com/20261208/b0483323b97c4ccc894054ceb57c3a26/c.html"
-            }
-          ],
           "status": "unavailable",
-          "reason": "未能独立核实12月10日港股上涨、下跌代表个股的完整收盘涨跌和公告归因；不以二手摘要替代个股行情。"
+          "reason": "未能核实12月11日港股个股代表的完整收盘行情及对应公司事件；不把指数方向或二手标题当作个股证据。"
         },
         {
           "direction": "down",
-          "name": "中国银行",
-          "ticker": "03988.HK",
-          "price": "5.70",
-          "change": -1.47,
-          "currency": "港元",
-          "market": "港股·银行",
-          "session": "Asia/Hong_Kong · 港元 · 含收市竞价",
-          "tradeDate": "2026-12-08",
-          "selection": "大型银行代表；息差、资产质量、风险偏好均可能影响定价。",
-          "facts": [
-            "12月8日常规收盘 5.70 港元，涨跌-1.47%。",
-            "未核验当日可确认涨跌原因的新增公司公告。"
-          ],
-          "cause": "大型银行代表；息差、资产质量、风险偏好均可能影响定价。",
-          "logic": [
-            "存贷定价影响息差",
-            "拨备影响利润",
-            "资本与分红影响回报"
-          ],
-          "plain": "像收息店，还要看成本与坏账。",
-          "watch": "净息差、信用成本、不良率。",
-          "boundary": "单日变化不代表长期趋势；媒体归因不等于公司公告，不宣称全市场涨跌第一。",
-          "limitStatus": "无A股日涨停；VCM未核验。",
-          "sources": [
-            {
-              "name": "市场收盘报道",
-              "url": "https://www2.xinhuanet.com/20261208/b0483323b97c4ccc894054ceb57c3a26/c.html"
-            }
-          ],
           "status": "unavailable",
-          "reason": "未能独立核实12月10日港股上涨、下跌代表个股的完整收盘涨跌和公告归因；不以二手摘要替代个股行情。"
+          "reason": "未能核实12月11日港股个股代表的完整收盘行情及对应公司事件；不把指数方向或二手标题当作个股证据。"
         }
       ]
     },
@@ -268,49 +158,49 @@
       "id": "us-stocks",
       "name": "美股重点",
       "label": "UNITED STATES / MAIN FOCUS",
-      "lead": "通胀仍高的担忧压低风险偏好，主要指数普跌。",
-      "tradingDate": "2026-12-10",
+      "lead": "科技股反弹带动纳指走高，标普微涨、道指小跌；采用周五常规收盘。",
+      "tradingDate": "2026-12-11",
       "session": "America/New_York · 美元 · 16:00常规时段收盘",
       "indices": [
         {
           "name": "标普500",
           "code": "SPX",
-          "close": "7,046.57",
-          "change": -2.91,
-          "date": "2026-12-10",
-          "source": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-e236400c210bfe20ab0fd642a35c89a8"
+          "close": "7,066.17",
+          "change": 0.3,
+          "date": "2026-12-11",
+          "source": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-33be69a04075b597a0b49321d8698ea1"
         },
         {
           "name": "纳斯达克综合指数",
           "code": "COMP",
-          "close": "23,334.34",
-          "change": -3.03,
-          "date": "2026-12-10",
-          "source": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-e236400c210bfe20ab0fd642a35c89a8"
+          "close": "23,587.96",
+          "change": 1.1,
+          "date": "2026-12-11",
+          "source": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-33be69a04075b597a0b49321d8698ea1"
         },
         {
           "name": "道琼斯工业平均指数",
           "code": "DJI",
-          "close": "49,148.59",
-          "change": -3.13,
-          "date": "2026-12-10",
-          "source": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-e236400c210bfe20ab0fd642a35c89a8"
+          "close": "48,993.88",
+          "change": -0.3,
+          "date": "2026-12-11",
+          "source": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-33be69a04075b597a0b49321d8698ea1"
         }
       ],
       "sources": [
         {
-          "name": "美联社·12月10日美股收盘",
-          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-e236400c210bfe20ab0fd642a35c89a8"
+          "name": "美联社·12月11日美股主要指数收盘（第三方报道）",
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-33be69a04075b597a0b49321d8698ea1"
         }
       ],
       "focus": [
         {
-          "title": "利率担忧下美股普跌",
-          "date": "2026-12-10",
-          "fact": "美联社报道，标普下跌2.9%、纳指综合下跌3.0%、道指下跌3.1%；约95%的标普500成份股收跌。报道将走势与通胀仍高及进一步加息担忧联系起来。",
-          "plain": "下跌扩散到多数成份股，不能只归结为某几家科技公司。",
-          "watch": "观察后续通胀、利率预期和公司盈利；报道归因不是唯一已证实原因。",
-          "source": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-e236400c210bfe20ab0fd642a35c89a8"
+          "title": "纳指反弹，标普与道指涨跌分化",
+          "date": "2026-12-11",
+          "fact": "美联社报道：标普500收7,066.17点、涨0.3%；纳斯达克综合指数收23,587.96点、涨1.1%；道指收48,993.88点、跌0.3%。美联社把当日支撑因素与油价回落及AI数据中心相关股票企稳联系起来。",
+          "plain": "科技较多的纳指走强，传统行业权重更高的道指微跌。",
+          "watch": "美国三大指数口径不同；留意利率、AI资本开支和下一批财报。报道中的原因是媒体解读，不是唯一因果证明。",
+          "source": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-33be69a04075b597a0b49321d8698ea1"
         }
       ],
       "lesson": {
@@ -327,66 +217,41 @@
           "name": "博通",
           "ticker": "AVGO",
           "price": "",
-          "change": 2,
+          "change": 8.7,
           "currency": "美元",
-          "market": "美股·半导体",
+          "market": "美股·半导体与AI基础设施",
           "session": "America/New_York · 美元 · 16:00常规时段收盘",
-          "tradeDate": "2026-12-10",
-          "limitStatus": "美国市场不适用A股涨跌停机制。",
-          "selection": "美联社报道其在普跌市中上涨，且提到季度利润和营收高于分析师预期；作为业绩事件清晰的代表个案，不代表全市场涨幅第一。",
+          "tradeDate": "2026-12-11",
+          "limitStatus": "不适用（美股不采用A股式日涨跌停）",
+          "selection": "选择依据：周五涨幅和公司当周业绩事件均有可核实来源；美联社称其是当日推动标普500的最强单一力量之一，不声称全市场涨幅第一。",
           "facts": [
-            "美联社报道博通12月10日上涨约2%。",
-            "报道指出其最新季度利润和营收高于分析师预期。"
+            "美联社报道：12月11日博通上涨8.7%。",
+            "公司12月9日提交给SEC的第四季度业绩公告称，Q4 AI半导体收入为223亿美元，同比增长245%；公司给出FY2027第一季度收入约387亿美元的展望。"
           ],
-          "cause": "分析：业绩超预期可能提升市场对收入兑现的判断，但估值和整体风险偏好也会影响股价。",
+          "cause": "分析：强劲业绩与AI收入展望可能改善市场对定制加速器及网络芯片需求的预期；当日股价反弹也处在科技板块回稳的市场环境中，不能据此确认单一原因。",
           "logic": [
-            "产品销售形成收入",
-            "产品组合、成本与研发投入影响利润率",
-            "订单兑现、库存和回款决定现金流质量"
+            "超大规模云厂商建设数据中心，形成定制芯片和高速网络需求。",
+            "芯片与互连交付转为半导体收入，再由产品组合、供给和成本共同决定毛利。",
+            "持续资本开支、客户集中度与回款状况决定需求能否转化为利润和现金流。"
           ],
-          "plain": "像商店交出的季度成绩单好于顾客原先预期，可能带来正面反应；下一季仍需继续交付。",
-          "watch": "跟踪后续收入、利润率、现金流与AI相关业务披露；不从单日涨幅推算长期回报。",
-          "boundary": "当前来源提供约2%变动和业绩方向，未核验精确收盘价；市场报道不能替代公司完整财报，不构成买卖建议。",
+          "plain": "像为大型云机房定制厨房和供电系统：订单变多可能推高收入，但扩产、成本和客户预算仍决定最终赚多少。",
+          "watch": "跟踪AI半导体收入、下一季收入指引、毛利率、客户集中度及经营现金流；用后续财报验证，而非用单日涨幅代替。",
+          "boundary": "12月11日的涨幅是已发生行情；将业绩或行业情绪视为唯一涨因属于分析。管理层展望不等于已经实现的营收，亦不代表估值便宜。",
           "sources": [
             {
-              "name": "美联社市场与个股报道",
-              "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-e236400c210bfe20ab0fd642a35c89a8"
+              "name": "美联社·12月11日市场与博通表现",
+              "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-33be69a04075b597a0b49321d8698ea1"
+            },
+            {
+              "name": "美国SEC·博通FY2026 Q4业绩公告",
+              "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm"
             }
-          ],
-          "status": "verified"
+          ]
         },
         {
           "direction": "down",
-          "name": "Ciena",
-          "ticker": "CIEN",
-          "price": "",
-          "change": -11.6,
-          "currency": "美元",
-          "market": "美股·网络设备",
-          "session": "America/New_York · 美元 · 16:00常规时段收盘",
-          "tradeDate": "2026-12-10",
-          "limitStatus": "美国市场不适用A股涨跌停机制。",
-          "selection": "美联社报道其当日下跌11.6%，并指出公司最新季度利润弱于分析师预期；作为业绩预期差案例，不宣称为全市场跌幅最大。",
-          "facts": [
-            "美联社报道Ciena下跌11.6%。",
-            "报道指出其最新季度利润低于分析师预期。"
-          ],
-          "cause": "分析：业绩与市场预期之间的落差可能引发重新定价；仅凭报道无法拆出估值、订单和供需各自贡献。",
-          "logic": [
-            "运营商采购带来设备收入",
-            "毛利率与费用决定利润转化",
-            "客户资本开支及订单转化影响后续现金流"
-          ],
-          "plain": "像考试分数本身不算差，但低于大家事先期待，市场仍可能失望。",
-          "watch": "核对公司后续正式业绩、订单与毛利率指引，比较实际结果和市场预期。",
-          "boundary": "报道只给出当日跌幅及盈利预期差，未核验精确收盘价或公司对股价的解释；相关性不证明唯一因果。",
-          "sources": [
-            {
-              "name": "美联社市场与个股报道",
-              "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-e236400c210bfe20ab0fd642a35c89a8"
-            }
-          ],
-          "status": "verified"
+          "status": "unavailable",
+          "reason": "未能核实12月11日具有明确公司事件、可信个股收盘涨幅与公告来源相匹配的代表性下跌案例；不按跌幅榜补填。"
         }
       ]
     },
@@ -394,7 +259,7 @@
       "id": "global-stocks",
       "name": "其他海外市场",
       "label": "GLOBAL / CONTEXT",
-      "lead": "日本与欧洲12月10日收盘点位尚待独立核验，保留最近已确认交易日。",
+      "lead": "日本与欧洲12月11日收盘点位未能逐项可靠交叉核验，保留最近已核数据。",
       "tradingDate": "2026-12-08",
       "session": "Europe/Berlin · 欧元 · Xetra收盘",
       "indices": [
@@ -431,12 +296,12 @@
       ],
       "focus": [
         {
-          "title": "日本与欧洲收盘行情暂待核",
-          "date": "2026-12-10",
-          "fact": "本次核验未取得日本及欧洲主要指数12月10日常规收盘的可靠逐项点位，页面保留旧交易日数据，不将盘中或无来源数字填作收盘。",
-          "plain": "这里宁可显示上一条已核数据，也不把未经核实的价格当成今天收盘。",
-          "watch": "待逐市场核实交易日、当地时区、收盘状态及原始行情来源后再更新。",
-          "source": "https://www.hkex.com.hk/"
+          "title": "全球其他市场保留已核交易日",
+          "date": "2026-12-14",
+          "fact": "截至北京时间12月14日09:00，本次未能将日本、德国及英国主要指数12月11日收盘值和当地交易日来源逐项可靠核齐；页面仍显示12月8日已核收盘，并为每项保留原日期。",
+          "plain": "宁可清楚标出旧交易日，也不把未核实报价写成周五收盘。",
+          "watch": "待获得日经指数及欧洲交易所/可信收盘来源后逐市场更新。",
+          "source": "https://indexes.nikkei.co.jp/en/nkave/archives/summary?dt=12112026&idx=nk225"
         }
       ],
       "lesson": {
@@ -446,77 +311,19 @@
       "representatives": [
         {
           "direction": "up",
-          "name": "Scout24",
-          "ticker": "G24.DE",
-          "price": "89.85",
-          "change": 1.3,
-          "currency": "欧元",
-          "market": "德国Xetra·数字平台",
-          "session": "Europe/Berlin · 欧元 · Xetra收盘",
-          "tradeDate": "2026-12-08",
-          "selection": "欧洲平台代表，未核验当日公告。",
-          "facts": [
-            "12月8日常规收盘 89.85 欧元，涨跌1.3%。",
-            "未核验当日可确认涨跌原因的新增公司公告。"
-          ],
-          "cause": "欧洲平台代表，未核验当日公告。",
-          "logic": [
-            "订阅形成收入",
-            "技术营销影响利润",
-            "续约决定现金流"
-          ],
-          "plain": "线上集市要把流量变成付费。",
-          "watch": "客户指标、收入、利润率。",
-          "boundary": "单日变化不代表长期趋势；媒体归因不等于公司公告，不宣称全市场涨跌第一。",
-          "limitStatus": "不适用A股涨停。",
-          "sources": [
-            {
-              "name": "市场收盘报道",
-              "url": "https://www.iwaicosmo.co.jp/investment/market/20261208.html"
-            }
-          ],
           "status": "unavailable",
-          "reason": "日本与欧洲12月10日收盘未完成可靠核验，无法选出有对应行情与公告证据的涨跌代表股。"
+          "reason": "日本与欧洲指数更新未完整核实至12月11日，暂不选股。"
         },
         {
           "direction": "down",
-          "name": "拜尔斯道夫",
-          "ticker": "BEI.DE",
-          "price": "81.38",
-          "change": -1.71,
-          "currency": "欧元",
-          "market": "德国Xetra·消费品",
-          "session": "Europe/Berlin · 欧元 · Xetra收盘",
-          "tradeDate": "2026-12-08",
-          "selection": "消费品个案，未核验当日公告。",
-          "facts": [
-            "12月8日常规收盘 81.38 欧元，涨跌-1.71%。",
-            "未核验当日可确认涨跌原因的新增公司公告。"
-          ],
-          "cause": "消费品个案，未核验当日公告。",
-          "logic": [
-            "销量影响收入",
-            "原料营销影响利润",
-            "复购检验品牌质量"
-          ],
-          "plain": "日用品店要算销量和进货推广成本。",
-          "watch": "销量、毛利、库存、现金流。",
-          "boundary": "单日变化不代表长期趋势；媒体归因不等于公司公告，不宣称全市场涨跌第一。",
-          "limitStatus": "不适用A股涨停。",
-          "sources": [
-            {
-              "name": "市场收盘报道",
-              "url": "https://www.iwaicosmo.co.jp/investment/market/20261208.html"
-            }
-          ],
           "status": "unavailable",
-          "reason": "日本与欧洲12月10日收盘未完成可靠核验，无法选出有对应行情与公告证据的涨跌代表股。"
+          "reason": "日本与欧洲指数更新未完整核实至12月11日，暂不选股。"
         }
       ]
     }
   ],
   "timing": {
-    "text": "每日北京时间09:00采用各市场最近已完成的常规交易日。12月8日早上，本期各区域均回看12月7日；美股16:00 EST对应北京时间8日05:00。盘后、隔夜报价与8日亚洲盘中不混入。时差与节假日逐市场核对，不能用同一自然日替代同一交易时段。",
+    "text": "每日北京时间09:00以各地最近完成的常规交易时段为基准。周一12月14日开市前，A股、港股和美股回看周五12月11日收盘；美国交易所16:00 EST收盘对应北京时间次日05:00。全球其他市场如未逐项核实收盘与时区，则保留旧日期并在该区域说明。盘后、隔夜与未完成的盘中行情不混入收盘值。",
     "source": "https://www.nyse.com/markets/hours-calendars"
   },
   "representativePolicy": "每个区域各选上涨、下跌一只，综合影响力、行业代表性及证据可靠性；不是全市场涨跌排名。股价事实与原因分析分开，旧公告明确标注，未确认的买卖动机不作事实。"
