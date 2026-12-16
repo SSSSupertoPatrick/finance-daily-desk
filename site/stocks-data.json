@@ -41,8 +41,8 @@
       ],
       "sources": [
         {
-          "name": "同花顺金融研究中心·A股12月11日收盘复盘（第三方行情报道）",
-          "url": "https://news.10jqka.com.cn/20261211/c682790217.shtml"
+          "name": "东方财富·12月15日A股收盘复盘（第三方行情报道）",
+          "url": "https://finance.eastmoney.com/a/202612153955707447.html"
         }
       ],
       "focus": [
@@ -179,8 +179,8 @@
       ],
       "sources": [
         {
-          "name": "美联社·12月11日美股主要指数收盘（第三方报道）",
-          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-33be69a04075b597a0b49321d8698ea1"
+          "name": "美联社·12月15日美股收盘报道",
+          "url": "https://apnews.com/article/37b550b57015b933455a6c8c7a94d4cc"
         }
       ],
       "focus": [
@@ -199,7 +199,7 @@
       },
       "extraLesson": {
         "title": "常规、盘后与隔夜行情分开",
-        "text": "本页用12月4日16:00 EST常规收盘。随后盘后价或7日新出现的隔夜报价，属于不同交易时段、流动性和信息条件，不混入这次09:00基准；纳斯达克综合也不能替换成纳斯达克100。"
+        "text": "本页采用2026年12月15日16:00 EST常规收盘。盘后报价属于不同交易时段，不混入本次基准；纳斯达克综合也不能替换成纳斯达克100。"
       },
       "representatives": [
         {
@@ -246,8 +246,8 @@
       ],
       "sources": [
         {
-          "name": "公开市场资料复核说明",
-          "url": "https://www.hkex.com.hk/"
+          "name": "ETNet·12月15日日经及欧洲指数延迟收盘行情",
+          "url": "https://www.etnet.com.hk/www/eng/news/news-article.php?category=market&newsid=20261215074&section=categorized"
         }
       ],
       "focus": [
