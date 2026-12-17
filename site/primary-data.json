@@ -1,8 +1,147 @@
 {
-  "updated": "2026-12-16",
-  "note": "截至北京时间12月16日09:00，检索中国及全球创投融资、产业资本、并购与IPO公开信息；未核验到同时具备企业、投资方或监管原始来源且交易阶段与关键条款均可确认的新增案例。保留原案例和公告日期；未披露金额、估值或用途不推算。",
-  "status": "本次未核验到符合条件的新增交易 · 保留原案例日期",
+  "updated": "2026-12-17",
+  "note": "截至北京时间12月17日，新增两项可由发行人或交易所披露核验的资本市场事件。中兴通讯H股认购尚待上市批准及交割条件；羲禾科技处于IPO发行申购阶段，不代表已上市。既有案例保留各自发生日期，不将旧事件包装成新增。金额、用途和商业分析分开呈现；未披露内容不推算。",
+  "status": "新增核验2项：中兴通讯拟发行新H股及羲禾科技IPO申购；其余案例保留原公告日期。",
   "cases": [
+    {
+      "id": "xihe-tech-star-ipo-subscription-20261216",
+      "category": "ipo",
+      "type": "科创板IPO · 发行申购",
+      "region": "中国 · 上海",
+      "date": "2026-12-16",
+      "title": "羲禾科技科创板启动申购：发行阶段不等于上市",
+      "company": "上海羲禾科技股份有限公司（688815）",
+      "amount": "88.70",
+      "unit": "元人民币/股",
+      "amountLabel": "发行价88.70元/股 · 发行申购",
+      "stage": "12月16日网上、网下申购；发行结果预计12月18日披露，尚未上市",
+      "color": "yellow",
+      "intro": "上交所发行信息显示本次公开发行3,254.742万股，发行价88.70元。申购、配售、缴款和挂牌是不同进度。",
+      "facts": [
+        "上交所发行资料显示，代码688815，发行股数3,254.742万股，发行价每股88.70元，申购日为12月16日。",
+        "按发行股数乘以发行价，发行总额约28.87亿元（未扣费用）；发行结果预计12月18日披露。",
+        "招股说明书列明募集资金计划用于AI计算/数据中心硅光集成芯片产业化、下一代硅光集成芯片研发与产业化及研发中心建设。",
+        "保荐机构为国泰海通证券。招股书原拟募资需求与定价后发行总额口径不同，不将两者混作同一数字。"
+      ],
+      "parties": "发行人：上海羲禾科技股份有限公司；交易所：上海证券交易所科创板；保荐机构：国泰海通证券。",
+      "business": "分析：IPO募集资金可支持研发和产业化，但技术研发、产线建设、客户导入到收入确认有周期；项目计划不能证明技术已量产或已经盈利，发行价也不是未来市场价格承诺。",
+      "flow": [
+        "投资者参与申购，待配售及发行结果公布",
+        "中签缴款与发行程序完成后，企业方能按规则使用募集资金",
+        "研发、产线建设与客户导入需经时间验证，经营回报并非即时发生"
+      ],
+      "moneyUse": [
+        "AI计算/数据中心硅光集成芯片产业化项目",
+        "下一代硅光集成芯片研发与产业化",
+        "研发中心建设；各项实际分配以发行后披露为准"
+      ],
+      "milestones": [
+        {
+          "name": "2026年12月16日网上、网下发行申购",
+          "state": "已披露"
+        },
+        {
+          "name": "发行结果公告（预计12月18日）",
+          "state": "待披露"
+        },
+        {
+          "name": "缴款、发行完成及上市安排",
+          "state": "待后续程序"
+        }
+      ],
+      "watch": [
+        {
+          "title": "发行结果与募资净额",
+          "text": "核对最终发行结果、实际募资额、费用和资金到账。",
+          "kind": "发行"
+        },
+        {
+          "title": "项目落地",
+          "text": "观察硅光产品研发、建设进度、客户验证及财报中的实际投产。",
+          "kind": "经营"
+        }
+      ],
+      "unknown": [
+        "本期处于申购阶段，最终配售结果、实际净募资额与上市日期待后续公告。",
+        "招股说明书列出的用途为募集资金计划，不代表已完成投入或商业化。",
+        "发行总额按发行股数与发行价计算，未扣发行费用；不与计划募资额混加。"
+      ],
+      "plain": "像科研团队拿到一笔建设预算，但申购只是发行流程的一步；实验、生产线和客户订单还要逐项兑现。",
+      "source": {
+        "name": "上海证券交易所·羲禾科技IPO发行信息",
+        "url": "https://www.sse.com.cn/ipo/home/index.shtml"
+      },
+      "number": "01"
+    },
+    {
+      "id": "zte-changxin-h-share-subscription-20261216",
+      "category": "capital",
+      "type": "上市公司定向认购 · H股发行",
+      "region": "中国 · 香港",
+      "date": "2026-12-16",
+      "title": "中兴通讯拟募约26.44亿港元：算力研发与战略股东安排",
+      "company": "中兴通讯股份有限公司（000063 / 00763）",
+      "amount": "26.44亿",
+      "unit": "港元",
+      "amountLabel": "约26.44亿港元 · 新H股认购（拟）",
+      "stage": "12月16日签订有条件认购协议；尚待上市批准和交割条件，交易未完成",
+      "color": "purple",
+      "intro": "公司公告称向长鑫存储技术（香港）有限公司有条件发行新H股。拟募资、股权变化和战略协同均不等于资金到账、订单或已形成合作。",
+      "facts": [
+        "拟发行147,944,377股新H股，每股认购价17.87港元，认购款约26.4377亿港元。",
+        "认购价较协议日H股收盘价18.81港元折让约5%；若交割，认购股份约占扩大后总股本3.00%。",
+        "公告称所得款项拟用于加强算力产品研发；董事会表示，引入具存储半导体背景的股东有望深化产业链与生态协同。这是战略意图，不代表已披露新增订单或合同。",
+        "认购方为长鑫存储技术（香港）有限公司，公告说明其为长鑫科技全资附属公司。"
+      ],
+      "parties": "发行人：中兴通讯；认购方：长鑫存储技术（香港）有限公司。公司股东会已授予一般性授权；实际完成仍取决于上市批准及协议条件。",
+      "business": "分析：新股融资先增加研发资金与股本。若研发投入转化为有竞争力的算力产品，再经客户验证、销售和回款，才可能形成经营收益；研发周期、市场竞争与摊薄会影响股东回报。公告所述产业协同是预期，不应当作已实现收入。",
+      "flow": [
+        "认购协议签署，交易仍属有条件安排",
+        "上市批准及交割条件满足后，公司才可能收到认购款",
+        "研发投入形成产品后，还需客户测试、采购与回款才能体现经营结果"
+      ],
+      "moneyUse": [
+        "公司披露拟加强算力产品研发",
+        "公告未披露具体预算分项，不按比例拆分资金"
+      ],
+      "milestones": [
+        {
+          "name": "2026年12月16日签订认购协议",
+          "state": "已披露"
+        },
+        {
+          "name": "申请H股上市批准并满足先决条件",
+          "state": "待完成"
+        },
+        {
+          "name": "股份发行、资金到账及研发进展",
+          "state": "待核验"
+        }
+      ],
+      "watch": [
+        {
+          "title": "交易完成条件",
+          "text": "关注联交所批准、先决条件、交割公告和最终发行数量。",
+          "kind": "交易"
+        },
+        {
+          "title": "资金转化",
+          "text": "关注算力产品研发、客户验证及后续财报披露的投入与收入。",
+          "kind": "经营"
+        }
+      ],
+      "unknown": [
+        "交易尚未交割，实际到账时间与能否完成未确定。",
+        "未披露具体研发预算、研发项目里程碑或客户订单，不推测。",
+        "公司披露战略协同意向，但未披露由此产生的合同或采购承诺。"
+      ],
+      "plain": "像公司为开发新产品筹备研发经费并引入产业投资人；钱还要等手续完成才到账，产品也要经客户验证才可能变成收入。",
+      "source": {
+        "name": "香港交易所披露易·中兴通讯H股认购公告（2026-12-16）",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1216/2026121601252_c.pdf"
+      },
+      "number": "02"
+    },
     {
       "id": "gongjinwei-series-b-20261204",
       "category": "funding",
@@ -70,7 +209,7 @@
         "name": "投资界 · 12月4日融资报道（非完整交割公告）",
         "url": "https://news.pedaily.cn/202612/572823.shtml"
       },
-      "number": "01"
+      "number": "03"
     },
     {
       "id": "zhangjiang-jiyixin-investment-ended-20261203",
@@ -137,7 +276,7 @@
         "name": "张江高科 · 12月3日董事会原公告",
         "url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225703735.PDF"
       },
-      "number": "02"
+      "number": "04"
     },
     {
       "id": "curegene-cplus-20261127",
@@ -204,7 +343,7 @@
         "name": "柯君医药 · 2026-11-27公司公告",
         "url": "https://www.curegene.com.cn/gongsixinwen/358.html"
       },
-      "number": "03"
+      "number": "05"
     },
     {
       "id": "ccba-control-sale-completed-20261127",
@@ -271,7 +410,7 @@
         "name": "The Coca-Cola Company · 11月27日交割公告",
         "url": "https://investors.coca-colacompany.com/news-events/press-releases/detail/1179/the-coca-cola-company-and-gutsche-family-investments-close-on-sale-of-controlling-interest-in-coca-cola-beverages-africa-to-coca-cola-hbc-ag"
       },
-      "number": "04"
+      "number": "06"
     },
     {
       "id": "jiutian-seriesa-20261125",
@@ -346,7 +485,7 @@
         "name": "投资界首发：转述公司声明及资金用途",
         "url": "https://news.pedaily.cn/202611/572348.shtml"
       },
-      "number": "05"
+      "number": "07"
     },
     {
       "id": "angtuo-seriesb-reported-20261123",
@@ -418,7 +557,7 @@
         "name": "交叉核对：新时空",
         "url": "https://www.newtimespace.com/zh-cn/tech/1463960.html"
       },
-      "number": "06"
+      "number": "08"
     },
     {
       "id": "bohai-grui-agreement-20261121",
@@ -489,7 +628,7 @@
         "name": "公司公告全文镜像（新浪财经）",
         "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=10000749&gather=1&id=12717455"
       },
-      "number": "07"
+      "number": "09"
     },
     {
       "id": "changyuandonggu-inquiry-delay-20261118",
@@ -550,7 +689,7 @@
         "name": "上交所刊载的延期回复公告",
         "url": "https://big5.sse.com.cn/site/cht/www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-11-18/603950_20261118_W49W.pdf"
       },
-      "number": "08"
+      "number": "10"
     },
     {
       "id": "shanghai-yahong-tender-20261117",
@@ -612,7 +751,7 @@
         "name": "上海亚虹要约收购报告书",
         "url": "https://static.cninfo.com.cn/finalpage/2026-11-17/1225673196.PDF"
       },
-      "number": "09"
+      "number": "11"
     },
     {
       "id": "sinotau-hk-offer-20261116",
@@ -669,7 +808,7 @@
         "name": "港交所刊载的先通医药招股章程及时间表",
         "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1116/2026111600012_c.pdf"
       },
-      "number": "10"
+      "number": "12"
     },
     {
       "id": "taboola-dianomi-effective-20261116",
@@ -735,7 +874,7 @@
         "name": "Taboola 发布的协议生效公告",
         "url": "https://investors.taboola.com/static-files/5f0abfdc-4c5a-41e6-b21c-6e3f87730c82"
       },
-      "number": "11"
+      "number": "13"
     },
     {
       "id": "icbc-capital-review-20261111",
@@ -791,7 +930,7 @@
         "name": "工商银行审核进展与原计划",
         "url": "https://www.thepaper.cn/newsDetail_forward_34453542"
       },
-      "number": "12"
+      "number": "14"
     },
     {
       "id": "loreal-pam2l-20261108",
@@ -846,7 +985,7 @@
         "name": "欧莱雅中国发布稿",
         "url": "https://www.prnasia.com/story/555303-1.shtml"
       },
-      "number": "13"
+      "number": "15"
     },
     {
       "id": "huaxin-csn-20261109",
@@ -901,7 +1040,7 @@
         "name": "华新建材交易公告全文（公开转载）",
         "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12696326&stockid=600801"
       },
-      "number": "14"
+      "number": "16"
     },
     {
       "id": "sand-ai-a-plus-20261105",
@@ -909,7 +1048,7 @@
       "type": "创投融资",
       "region": "中国",
       "date": "2026-11-05",
-      "number": "15",
+      "number": "17",
       "title": "2亿美元之后：模型、算力与付费客户怎么接上？",
       "company": "Sand.ai · 视频生成模型",
       "amount": "2",
@@ -1005,7 +1144,7 @@
       "type": "创投融资",
       "region": "中国",
       "date": "2026-11-03",
-      "number": "16",
+      "number": "18",
       "title": "5亿元C+轮之后，资金怎样走向产品价值？",
       "company": "暖芯迦 · 视觉脑机接口",
       "amount": "5",
@@ -1081,7 +1220,7 @@
       "type": "产业资本",
       "region": "中国",
       "date": "2026-10-30",
-      "number": "17",
+      "number": "19",
       "title": "50亿的投资计划，离真正投出去还有几步？",
       "company": "招商公路 × 人工智能产业基金",
       "amount": "50",
@@ -1182,7 +1321,7 @@
       "type": "创投融资",
       "region": "全球 · 美国",
       "date": "2026-10-29",
-      "number": "18",
+      "number": "20",
       "title": "都叫融资，这1亿美元其实分成两种钱。",
       "company": "Collective · 面向个体创业者的财务平台",
       "amount": "1",
@@ -1273,7 +1412,7 @@
       "type": "创投融资",
       "region": "中国",
       "date": "2026-10-28",
-      "number": "19",
+      "number": "21",
       "title": "7亿元B轮之后，脑机接口还要闯哪些关？",
       "company": "脑虎科技 · 脑机接口",
       "amount": "7",
