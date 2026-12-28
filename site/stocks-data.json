@@ -1,62 +1,58 @@
 {
-  "updated": "2026-12-25",
-  "note": "北京时间12月25日09:00，以12月24日各市场已完成交易时段为基准。港股与美股为节前半日市。圣诞节休市安排以交易所公告为准。",
+  "updated": "2026-12-28",
+  "note": "周一早读按各市场最近完成交易时段整理。港美股12月25日休市，12月24日为缩短交易时段。欧洲收盘数据待核实。",
   "markets": [
     {
       "id": "a-shares",
       "name": "A股观察",
       "label": "CHINA / A-SHARES",
-      "lead": "A股主要指数小幅收涨，机器人相关股票活跃。",
-      "tradingDate": "2026-12-24",
+      "lead": "A股节前周五主要指数下跌，创业板跌幅较大。",
+      "tradingDate": "2026-12-25",
       "session": "Asia/Shanghai · 人民币 · 15:00收盘",
       "indices": [
         {
           "name": "上证指数",
           "code": "000001",
-          "close": "3,583.72",
-          "change": 0.14,
-          "date": "2026-12-24"
+          "close": "3,557.74",
+          "change": -0.73,
+          "date": "2026-12-25"
         },
         {
           "name": "深证成指",
           "code": "399001",
-          "close": "10,478.06",
-          "change": 0.39,
-          "date": "2026-12-24"
+          "close": "10,310.05",
+          "change": -1.6,
+          "date": "2026-12-25"
         },
         {
           "name": "创业板指",
           "code": "399006",
-          "close": "2,238.04",
-          "change": 0.48,
-          "date": "2026-12-24"
+          "close": "2,189.33",
+          "change": -2.18,
+          "date": "2026-12-25"
         },
         {
           "name": "沪深300",
           "code": "000300",
-          "close": "3,929.50",
-          "change": 0,
-          "date": "2026-12-24"
+          "close": "3,902.84",
+          "change": -0.68,
+          "date": "2026-12-25"
         }
       ],
       "sources": [
         {
-          "name": "上海证券报收评",
-          "url": "https://finance.eastmoney.com/a/202612243963384223.html"
-        },
-        {
-          "name": "中证指数",
-          "url": "https://www.csindex.com.cn/sseportal/csiportal/hy_syl/syl.jsp"
+          "name": "收盘报道",
+          "url": "https://news.10jqka.com.cn/20261225/c683276397.shtml"
         }
       ],
       "focus": [
         {
-          "title": "A股主要指数小幅收涨，机器人相关股票活跃。",
-          "date": "2026-12-24",
-          "fact": "上证3583.72点涨0.14%，深证成指10478.06点涨0.39%，创业板2238.04点涨0.48%，沪深300收3929.50点，涨幅约0.00%。",
-          "plain": "主要指数涨幅较小，行业表现可以有明显差异。",
-          "watch": "留意节后交易与公司公告。单日涨跌不足以确认个股原因。",
-          "source": "https://finance.eastmoney.com/a/202612243963384223.html"
+          "title": "A股周五主要指数回落",
+          "date": "2026-12-25",
+          "fact": "上证收3557.74点，深证成指10310.05点，创业板2189.33点。沪深300收3902.84点。",
+          "plain": "成长股相关指数跌幅较大，指数表现不代表所有公司。",
+          "watch": "关注下个交易日成交与上市公司公告。",
+          "source": "https://news.10jqka.com.cn/20261225/c683276397.shtml"
         }
       ],
       "lesson": {
@@ -67,12 +63,12 @@
         {
           "direction": "up",
           "status": "unavailable",
-          "reason": "本期未同时核实该方向的公司事件和完整收盘行情，暂缺代表股。"
+          "reason": "本期未同时核实该方向的完整收盘行情及公司事件，暂缺代表股。"
         },
         {
           "direction": "down",
           "status": "unavailable",
-          "reason": "本期未同时核实该方向的公司事件和完整收盘行情，暂缺代表股。"
+          "reason": "本期未同时核实该方向的完整收盘行情及公司事件，暂缺代表股。"
         }
       ]
     },
@@ -80,7 +76,7 @@
       "id": "hk-stocks",
       "name": "港股观察",
       "label": "HONG KONG / HK EQUITIES",
-      "lead": "港股节前半日市三项指数上涨。",
+      "lead": "港股平安夜半日市主要指数上涨，12月25日休市。",
       "tradingDate": "2026-12-24",
       "session": "Asia/Hong_Kong · 港元 · 12:00半日市收盘",
       "indices": [
@@ -108,21 +104,17 @@
       ],
       "sources": [
         {
-          "name": "财联社·半日市收评",
+          "name": "收盘报道",
           "url": "https://m.cls.cn/detail/2571390"
-        },
-        {
-          "name": "东方财富·港股收评",
-          "url": "https://finance.eastmoney.com/a/202612243963228915.html"
         }
       ],
       "focus": [
         {
-          "title": "港股节前半日市三项指数上涨。",
+          "title": "港股节前半日市收高",
           "date": "2026-12-24",
-          "fact": "恒指22697.41点涨0.46%，恒生科技3621.78点涨0.81%，国企指数7748.94点涨0.55%。",
-          "plain": "半日市成交时间较短，成交额不宜直接与完整交易日比较。",
-          "watch": "留意节后交易与公司公告。单日涨跌不足以确认个股原因。",
+          "fact": "恒指涨0.46%，恒生科技涨0.81%，国企指数涨0.55%。",
+          "plain": "半日市与完整交易日的成交额不宜直接比较。",
+          "watch": "关注节后成交与平台公司公告。",
           "source": "https://m.cls.cn/detail/2571390"
         }
       ],
@@ -138,12 +130,12 @@
         {
           "direction": "up",
           "status": "unavailable",
-          "reason": "本期未同时核实该方向的公司事件和完整收盘行情，暂缺代表股。"
+          "reason": "本期未同时核实该方向的完整收盘行情及公司事件，暂缺代表股。"
         },
         {
           "direction": "down",
           "status": "unavailable",
-          "reason": "本期未同时核实该方向的公司事件和完整收盘行情，暂缺代表股。"
+          "reason": "本期未同时核实该方向的完整收盘行情及公司事件，暂缺代表股。"
         }
       ]
     },
@@ -151,7 +143,7 @@
       "id": "us-stocks",
       "name": "美股重点",
       "label": "UNITED STATES / MAIN FOCUS",
-      "lead": "美股节前缩短交易时段，三大指数收高。",
+      "lead": "美股节前提前收盘，三大指数上涨，12月25日休市。",
       "tradingDate": "2026-12-24",
       "session": "America/New_York · 美元 · 13:00提前收盘",
       "indices": [
@@ -179,17 +171,17 @@
       ],
       "sources": [
         {
-          "name": "美联社·12月24日收盘",
+          "name": "收盘报道",
           "url": "https://apnews.com/article/dcbd87ad2f33878336d558458af1d023"
         }
       ],
       "focus": [
         {
-          "title": "美股节前缩短交易时段，三大指数收高。",
+          "title": "美股提前收盘时三大指数收高",
           "date": "2026-12-24",
-          "fact": "标普500收7430.93点涨0.7%，纳斯达克综合25187.15点涨0.6%，道指50539.15点涨0.9%。12月25日休市。",
-          "plain": "美股提前收盘，指数上涨不能直接代表每只股票。",
-          "watch": "留意节后交易与公司公告。单日涨跌不足以确认个股原因。",
+          "fact": "标普500涨约0.7%，纳斯达克综合涨约0.6%，道指涨约0.9%。",
+          "plain": "缩短交易时段的指数涨跌不能说明每家公司经营变化。",
+          "watch": "关注节后交易和科技公司财报预期。",
           "source": "https://apnews.com/article/dcbd87ad2f33878336d558458af1d023"
         }
       ],
@@ -205,12 +197,12 @@
         {
           "direction": "up",
           "status": "unavailable",
-          "reason": "本期未同时核实该方向的公司事件和完整收盘行情，暂缺代表股。"
+          "reason": "本期未同时核实该方向的完整收盘行情及公司事件，暂缺代表股。"
         },
         {
           "direction": "down",
           "status": "unavailable",
-          "reason": "本期未同时核实该方向的公司事件和完整收盘行情，暂缺代表股。"
+          "reason": "本期未同时核实该方向的完整收盘行情及公司事件，暂缺代表股。"
         }
       ]
     },
@@ -218,32 +210,39 @@
       "id": "global-stocks",
       "name": "其他海外市场",
       "label": "GLOBAL / CONTEXT",
-      "lead": "日经225节前上涨，欧洲市场点位暂缺。",
-      "tradingDate": "2026-12-24",
+      "lead": "日本市场周五回落，欧洲最新精确点位待核实。",
+      "tradingDate": "2026-12-25",
       "session": "Asia/Tokyo · 日元 · 15:30收盘",
       "indices": [
         {
           "name": "日经225",
           "code": "N225",
-          "close": "60,615.39",
-          "change": 0.7,
-          "date": "2026-12-24"
+          "close": "60,245.04",
+          "change": -0.61,
+          "date": "2026-12-25"
+        },
+        {
+          "name": "东证指数",
+          "code": "TOPIX",
+          "close": "3,910.96",
+          "change": -0.37,
+          "date": "2026-12-25"
         }
       ],
       "sources": [
         {
-          "name": "日经指数公司",
-          "url": "https://indexes.nikkei.co.jp/cz/nkave/index/profile?cid=5&idx=nk225"
+          "name": "收盘报道",
+          "url": "https://www.cnfin.com/gs-lb/detail/20261225/4514105_1.html"
         }
       ],
       "focus": [
         {
-          "title": "日经225节前上涨，欧洲市场点位暂缺。",
-          "date": "2026-12-24",
-          "fact": "日经225收60615.39点，涨0.70%。欧洲精确点位本期未核实，留空。",
-          "plain": "比较跨市场表现时要先对齐交易时段与币种。",
-          "watch": "留意节后交易与公司公告。单日涨跌不足以确认个股原因。",
-          "source": "https://indexes.nikkei.co.jp/cz/nkave/index/profile?cid=5&idx=nk225"
+          "title": "日本股市周五回落",
+          "date": "2026-12-25",
+          "fact": "日经225收60245.04点，跌0.61%；东证指数收3910.96点，跌0.37%。",
+          "plain": "不同市场的交易日和汇率会影响跨市场比较。",
+          "watch": "关注日元变化与节后交易。欧洲点位待核实。",
+          "source": "https://www.cnfin.com/gs-lb/detail/20261225/4514105_1.html"
         }
       ],
       "lesson": {
@@ -254,12 +253,12 @@
         {
           "direction": "up",
           "status": "unavailable",
-          "reason": "本期未同时核实该方向的公司事件和完整收盘行情，暂缺代表股。"
+          "reason": "本期未同时核实该方向的完整收盘行情及公司事件，暂缺代表股。"
         },
         {
           "direction": "down",
           "status": "unavailable",
-          "reason": "本期未同时核实该方向的公司事件和完整收盘行情，暂缺代表股。"
+          "reason": "本期未同时核实该方向的完整收盘行情及公司事件，暂缺代表股。"
         }
       ]
     }
