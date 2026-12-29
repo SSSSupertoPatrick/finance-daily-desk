@@ -1,58 +1,58 @@
 {
-  "updated": "2026-12-28",
-  "note": "周一早读按各市场最近完成交易时段整理。港美股12月25日休市，12月24日为缩短交易时段。欧洲收盘数据待核实。",
+  "updated": "2026-12-29",
+  "note": "按各市场12月28日已完成的常规交易时段整理，盘中报价不作为收盘价。代表股分析中的可能原因需要后续公告验证。",
   "markets": [
     {
       "id": "a-shares",
       "name": "A股观察",
       "label": "CHINA / A-SHARES",
-      "lead": "A股节前周五主要指数下跌，创业板跌幅较大。",
-      "tradingDate": "2026-12-25",
+      "lead": "A股主要指数涨跌互现，创业板指小幅上涨。",
+      "tradingDate": "2026-12-28",
       "session": "Asia/Shanghai · 人民币 · 15:00收盘",
       "indices": [
         {
           "name": "上证指数",
           "code": "000001",
-          "close": "3,557.74",
-          "change": -0.73,
-          "date": "2026-12-25"
+          "close": "3,553.67",
+          "change": -0.11,
+          "date": "2026-12-28"
         },
         {
           "name": "深证成指",
           "code": "399001",
-          "close": "10,310.05",
-          "change": -1.6,
-          "date": "2026-12-25"
+          "close": "10,274.88",
+          "change": -0.34,
+          "date": "2026-12-28"
         },
         {
           "name": "创业板指",
           "code": "399006",
-          "close": "2,189.33",
-          "change": -2.18,
-          "date": "2026-12-25"
+          "close": "2,194.40",
+          "change": 0.23,
+          "date": "2026-12-28"
         },
         {
           "name": "沪深300",
           "code": "000300",
-          "close": "3,902.84",
-          "change": -0.68,
-          "date": "2026-12-25"
+          "close": "3,899.96",
+          "change": -0.07,
+          "date": "2026-12-28"
         }
       ],
       "sources": [
         {
           "name": "收盘报道",
-          "url": "https://news.10jqka.com.cn/20261225/c683276397.shtml"
+          "url": "https://news.10jqka.com.cn/20261228/c683329176.shtml"
         }
       ],
       "focus": [
         {
-          "title": "A股周五主要指数回落",
-          "date": "2026-12-25",
-          "fact": "上证收3557.74点，深证成指10310.05点，创业板2189.33点。沪深300收3902.84点。",
-          "plain": "成长股相关指数跌幅较大，指数表现不代表所有公司。",
-          "watch": "关注下个交易日成交与上市公司公告。",
-          "source": "https://news.10jqka.com.cn/20261225/c683276397.shtml"
+          "title": "主要指数涨跌互现，成交额较前日减少",
+          "date": "2026-12-28",
+          "fact": "上证跌0.11%，深证成指跌0.34%，创业板指涨0.23%。收评统计全市场成交约1.14万亿元。",
+          "plain": "不同指数的成分和权重不同，指数涨跌可以分化。",
+          "watch": "关注成交额、市场广度及上市公司公告。",
+          "source": "https://news.10jqka.com.cn/20261228/c683329176.shtml"
         }
       ],
       "lesson": {
@@ -62,13 +62,77 @@
       "representatives": [
         {
           "direction": "up",
-          "status": "unavailable",
-          "reason": "本期未同时核实该方向的完整收盘行情及公司事件，暂缺代表股。"
+          "status": "verified",
+          "name": "中际旭创",
+          "ticker": "300308",
+          "market": "深交所创业板",
+          "currency": "元",
+          "change": 2.01,
+          "price": "369.02",
+          "session": "Asia/Shanghai · 收盘",
+          "selection": "光通信产业链代表，成交额较大。",
+          "facts": [
+            "12月28日收369.02元，涨2.01%，当日未触及涨停价。",
+            "公司此前披露回购方案，回购用途包括股权激励或员工持股。"
+          ],
+          "cause": "光模块需求与交付预期可能影响估值。单日上涨原因无法确定。",
+          "logic": [
+            "数据中心建设影响高速光模块需求",
+            "客户验证与交付影响收入确认",
+            "产品结构和良率影响毛利"
+          ],
+          "plain": "像数据中心的高速连接线，订单最终要通过交付变成收入。",
+          "watch": "关注客户验证、收入与毛利率。",
+          "boundary": "回购计划不代表当日涨幅由回购造成，也不证明新增订单。",
+          "sources": [
+            {
+              "name": "收盘行情",
+              "url": "https://finance.eastmoney.com/a/202612283965968094.html"
+            },
+            {
+              "name": "回购公告",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-12-07/1225712494.PDF"
+            }
+          ],
+          "limitStatus": "收盘未封涨停；是否盘中触板未核实。",
+          "tradeDate": "2026-12-28"
         },
         {
           "direction": "down",
-          "status": "unavailable",
-          "reason": "本期未同时核实该方向的完整收盘行情及公司事件，暂缺代表股。"
+          "status": "verified",
+          "name": "恒宝股份",
+          "ticker": "002104",
+          "market": "深交所主板",
+          "currency": "元",
+          "change": -7.3,
+          "price": "12.45",
+          "session": "Asia/Shanghai · 收盘",
+          "selection": "数字人民币与密码题材交易活跃，换手率较高。",
+          "facts": [
+            "12月28日收12.45元，跌7.30%，换手率33.60%。",
+            "12月25日公司提示数字人民币相关收入占比不足5%，抗量子密码业务尚无收入。"
+          ],
+          "cause": "题材预期调整可能影响交易价格，不能确定资金动机。",
+          "logic": [
+            "支付安全产品需要客户采购与部署",
+            "试点业务收入占比小，规模化仍需验证",
+            "研发概念需形成订单与回款才能贡献利润"
+          ],
+          "plain": "像新支付工具还在试用，热度和实际收费可以不同。",
+          "watch": "关注定期报告中的分业务收入与订单。",
+          "boundary": "未核验当日盘中触板，不能将概念等同于业绩。",
+          "sources": [
+            {
+              "name": "收盘行情",
+              "url": "https://stock.10jqka.com.cn/20261228/c683342878.shtml"
+            },
+            {
+              "name": "公司风险提示",
+              "url": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-12-25/33daf129-98e9-4f8c-ae04-39ba5e78010a.PDF"
+            }
+          ],
+          "limitStatus": "收盘未封跌停；是否盘中触板未核实。",
+          "tradeDate": "2026-12-28"
         }
       ]
     },
@@ -76,46 +140,46 @@
       "id": "hk-stocks",
       "name": "港股观察",
       "label": "HONG KONG / HK EQUITIES",
-      "lead": "港股平安夜半日市主要指数上涨，12月25日休市。",
-      "tradingDate": "2026-12-24",
-      "session": "Asia/Hong_Kong · 港元 · 12:00半日市收盘",
+      "lead": "港股节后首个交易日主要指数下跌，科技指数跌幅较大。",
+      "tradingDate": "2026-12-28",
+      "session": "Asia/Hong_Kong · 港元 · 收市竞价结束后收盘",
       "indices": [
         {
           "name": "恒生指数",
           "code": "HSI",
-          "close": "22,697.41",
-          "change": 0.46,
-          "date": "2026-12-24"
+          "close": "22,383.55",
+          "change": -1.38,
+          "date": "2026-12-28"
         },
         {
           "name": "恒生科技指数",
           "code": "HSTECH",
-          "close": "3,621.78",
-          "change": 0.81,
-          "date": "2026-12-24"
+          "close": "3,495.72",
+          "change": -3.48,
+          "date": "2026-12-28"
         },
         {
           "name": "恒生中国企业指数",
           "code": "HSCEI",
-          "close": "7,748.94",
-          "change": 0.55,
-          "date": "2026-12-24"
+          "close": "7,609.85",
+          "change": -1.79,
+          "date": "2026-12-28"
         }
       ],
       "sources": [
         {
           "name": "收盘报道",
-          "url": "https://m.cls.cn/detail/2571390"
+          "url": "https://www.cls.cn/detail/2574386"
         }
       ],
       "focus": [
         {
-          "title": "港股节前半日市收高",
-          "date": "2026-12-24",
-          "fact": "恒指涨0.46%，恒生科技涨0.81%，国企指数涨0.55%。",
-          "plain": "半日市与完整交易日的成交额不宜直接比较。",
-          "watch": "关注节后成交与平台公司公告。",
-          "source": "https://m.cls.cn/detail/2571390"
+          "title": "恒生科技指数跌3.48%",
+          "date": "2026-12-28",
+          "fact": "恒指跌1.38%，恒生科技跌3.48%，国企指数跌1.79%。",
+          "plain": "科技指数下跌幅度较大，不能据此推断每家科技公司的利润变化。",
+          "watch": "关注公司财报、利率与后续成交。",
+          "source": "https://www.cls.cn/detail/2574386"
         }
       ],
       "lesson": {
@@ -129,13 +193,77 @@
       "representatives": [
         {
           "direction": "up",
-          "status": "unavailable",
-          "reason": "本期未同时核实该方向的完整收盘行情及公司事件，暂缺代表股。"
+          "status": "verified",
+          "name": "亚信科技",
+          "ticker": "01675",
+          "market": "香港交易所",
+          "currency": "港元",
+          "change": 11.59,
+          "price": "3.13",
+          "session": "Asia/Hong_Kong · 收市后",
+          "selection": "网络安全与企业软件方向的代表，涨幅较突出。",
+          "facts": [
+            "12月28日收3.13港元，涨11.59%。",
+            "公司12月23日发布升级版物理人工智能产品体系。"
+          ],
+          "cause": "安全需求与产品发布可能影响市场预期，具体买卖原因无法核实。",
+          "logic": [
+            "企业数字化增加安全与软件需求",
+            "产品需要客户部署及持续服务",
+            "合同交付与续费决定收入质量"
+          ],
+          "plain": "像给企业的信息系统装安全门，装机和持续维护才可能带来收入。",
+          "watch": "关注商业合同、交付和服务收入。",
+          "boundary": "产品发布不证明新增订单；港股不适用A股封板口径。",
+          "sources": [
+            {
+              "name": "历史行情",
+              "url": "https://cn.investing.com/equities/asiainfo-technologies-historical-data"
+            },
+            {
+              "name": "产品发布报道",
+              "url": "https://finance.eastmoney.com/a/202612283965475355.html"
+            }
+          ],
+          "limitStatus": "海外市场不适用A股涨跌停口径。",
+          "tradeDate": "2026-12-28"
         },
         {
           "direction": "down",
-          "status": "unavailable",
-          "reason": "本期未同时核实该方向的完整收盘行情及公司事件，暂缺代表股。"
+          "status": "verified",
+          "name": "小米集团",
+          "ticker": "01810",
+          "market": "香港交易所",
+          "currency": "港元",
+          "change": -5.3,
+          "price": "23.94",
+          "session": "Asia/Hong_Kong · 收市后",
+          "selection": "消费电子与汽车业务覆盖广，权重较高。",
+          "facts": [
+            "12月28日港元柜台收23.94港元，跌约5.30%。",
+            "公司11月24日披露前三季度业绩。"
+          ],
+          "cause": "科技股风险偏好变化可能影响估值，未核实当日单一公司事件构成原因。",
+          "logic": [
+            "手机销量与单价影响硬件收入",
+            "汽车交付和成本影响汽车业务毛利",
+            "研发投入与现金流影响长期盈利"
+          ],
+          "plain": "像同时经营手机和汽车门店，要分别看销量、成本与回款。",
+          "watch": "关注交付量、分部毛利与现金流。",
+          "boundary": "不能把历史配售价当成所有投资者成本；港股不适用A股封板口径。",
+          "sources": [
+            {
+              "name": "收盘报道",
+              "url": "https://m.10jqka.com.cn/20261228/c683340484.shtml"
+            },
+            {
+              "name": "公司业绩公告",
+              "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1124/2026112400539_c.pdf"
+            }
+          ],
+          "limitStatus": "海外市场不适用A股涨跌停口径。",
+          "tradeDate": "2026-12-28"
         }
       ]
     },
@@ -143,46 +271,46 @@
       "id": "us-stocks",
       "name": "美股重点",
       "label": "UNITED STATES / MAIN FOCUS",
-      "lead": "美股节前提前收盘，三大指数上涨，12月25日休市。",
-      "tradingDate": "2026-12-24",
-      "session": "America/New_York · 美元 · 13:00提前收盘",
+      "lead": "美股三大指数小幅下跌，科技与航空股表现分化。",
+      "tradingDate": "2026-12-28",
+      "session": "America/New_York · 美元 · 16:00常规收盘",
       "indices": [
         {
           "name": "标普500",
           "code": "SPX",
-          "close": "7,430.93",
-          "change": 0.7,
-          "date": "2026-12-24"
+          "close": "7,418.97",
+          "change": -0.16,
+          "date": "2026-12-28"
         },
         {
           "name": "纳斯达克综合指数",
           "code": "COMP",
-          "close": "25,187.15",
-          "change": 0.6,
-          "date": "2026-12-24"
+          "close": "25,090.63",
+          "change": -0.38,
+          "date": "2026-12-28"
         },
         {
           "name": "道琼斯工业平均指数",
           "code": "DJI",
-          "close": "50,539.15",
-          "change": 0.9,
-          "date": "2026-12-24"
+          "close": "50,481.92",
+          "change": -0.11,
+          "date": "2026-12-28"
         }
       ],
       "sources": [
         {
           "name": "收盘报道",
-          "url": "https://apnews.com/article/dcbd87ad2f33878336d558458af1d023"
+          "url": "https://apnews.com/article/1ddfc7c05f6a6ae4723282764044f2be"
         }
       ],
       "focus": [
         {
-          "title": "美股提前收盘时三大指数收高",
-          "date": "2026-12-24",
-          "fact": "标普500涨约0.7%，纳斯达克综合涨约0.6%，道指涨约0.9%。",
-          "plain": "缩短交易时段的指数涨跌不能说明每家公司经营变化。",
-          "watch": "关注节后交易和科技公司财报预期。",
-          "source": "https://apnews.com/article/dcbd87ad2f33878336d558458af1d023"
+          "title": "美股节后恢复交易，三大指数收低",
+          "date": "2026-12-28",
+          "fact": "标普500跌约0.16%，纳斯达克综合跌约0.38%，道指跌约0.11%。",
+          "plain": "大型科技股权重较高，其波动会影响指数。",
+          "watch": "关注财报预期、利率与科技公司公告。",
+          "source": "https://apnews.com/article/1ddfc7c05f6a6ae4723282764044f2be"
         }
       ],
       "lesson": {
@@ -196,13 +324,73 @@
       "representatives": [
         {
           "direction": "up",
-          "status": "unavailable",
-          "reason": "本期未同时核实该方向的完整收盘行情及公司事件，暂缺代表股。"
+          "status": "verified",
+          "name": "Dollar Tree",
+          "ticker": "DLTR",
+          "market": "纳斯达克",
+          "currency": "美元",
+          "change": 4.26,
+          "price": "153.58",
+          "session": "America/New_York · 16:00常规收盘",
+          "selection": "折扣零售代表，可观察客流与同店销售。",
+          "facts": [
+            "12月28日涨约4.26%，收153.58美元。",
+            "公司11月24日公布第三季度收入增长6.9%，同店销售增长4.6%。"
+          ],
+          "cause": "此前业绩与价值零售需求预期可能支撑股价，当日原因未获公司确认。",
+          "logic": [
+            "客流与客单价决定同店销售",
+            "采购与运营成本影响利润率",
+            "经营现金流支持门店投入"
+          ],
+          "plain": "像折扣商店，客流增加仍要看每件商品赚多少。",
+          "watch": "关注同店销售、毛利和库存。",
+          "boundary": "业绩发布时间早于交易日，不能认定其是当日唯一原因。",
+          "sources": [
+            {
+              "name": "收盘数据",
+              "url": "https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-011-5105189"
+            },
+            {
+              "name": "公司业绩",
+              "url": "https://corporate.dollartree.com/news-media/press-releases/detail/313/dollar-tree-inc-reports-third-quarter-results"
+            }
+          ],
+          "limitStatus": "海外市场不适用A股涨跌停口径。",
+          "tradeDate": "2026-12-28"
         },
         {
           "direction": "down",
-          "status": "unavailable",
-          "reason": "本期未同时核实该方向的完整收盘行情及公司事件，暂缺代表股。"
+          "status": "verified",
+          "name": "达美航空",
+          "ticker": "DAL",
+          "market": "纽约证券交易所",
+          "currency": "美元",
+          "change": -0.8,
+          "price": "",
+          "session": "America/New_York · 16:00常规收盘",
+          "selection": "航空运输代表，便于观察旅行需求与成本。",
+          "facts": [
+            "12月28日收跌约0.8%。",
+            "美联社报道航空股在地缘事件后走弱。"
+          ],
+          "cause": "燃油价格与出行风险预期可能影响航空股，无法确定当日交易的具体动机。",
+          "logic": [
+            "客运需求与票价影响收入",
+            "燃油与人工成本影响利润",
+            "运力调整和现金流影响经营弹性"
+          ],
+          "plain": "像经营航班，机票卖得好还要覆盖燃油与运营成本。",
+          "watch": "关注客运收入、单位成本及燃油价格。",
+          "boundary": "未核实精确收盘价，地缘事件与股价的因果关系无法确认。",
+          "sources": [
+            {
+              "name": "收盘报道",
+              "url": "https://apnews.com/article/a810c9f2147ee8a8e9b1cfc45771f3fe"
+            }
+          ],
+          "limitStatus": "海外市场不适用A股涨跌停口径。",
+          "tradeDate": "2026-12-28"
         }
       ]
     },
@@ -210,39 +398,43 @@
       "id": "global-stocks",
       "name": "其他海外市场",
       "label": "GLOBAL / CONTEXT",
-      "lead": "日本市场周五回落，欧洲最新精确点位待核实。",
-      "tradingDate": "2026-12-25",
-      "session": "Asia/Tokyo · 日元 · 15:30收盘",
+      "lead": "日本日经下跌，东证上涨。法国、德国主要指数上涨，英国休市。",
+      "tradingDate": "2026-12-28",
+      "session": "日本 Asia/Tokyo · 日元 · 15:30收盘；欧洲各地常规收盘",
       "indices": [
         {
           "name": "日经225",
           "code": "N225",
-          "close": "60,245.04",
-          "change": -0.61,
-          "date": "2026-12-25"
+          "close": "59,947.27",
+          "change": -0.49,
+          "date": "2026-12-28"
         },
         {
           "name": "东证指数",
           "code": "TOPIX",
-          "close": "3,910.96",
-          "change": -0.37,
-          "date": "2026-12-25"
+          "close": "3,916.57",
+          "change": 0.14,
+          "date": "2026-12-28"
         }
       ],
       "sources": [
         {
           "name": "收盘报道",
-          "url": "https://www.cnfin.com/gs-lb/detail/20261225/4514105_1.html"
+          "url": "https://www.cnfin.com/gs-lb/detail/20261228/4514740_1.html"
+        },
+        {
+          "name": "欧洲收盘报道",
+          "url": "https://www1.xinhuanet.com/fortune/20261229/43967d5143684d21a9bab0149bb2e63f/c.html"
         }
       ],
       "focus": [
         {
-          "title": "日本股市周五回落",
-          "date": "2026-12-25",
-          "fact": "日经225收60245.04点，跌0.61%；东证指数收3910.96点，跌0.37%。",
-          "plain": "不同市场的交易日和汇率会影响跨市场比较。",
-          "watch": "关注日元变化与节后交易。欧洲点位待核实。",
-          "source": "https://www.cnfin.com/gs-lb/detail/20261225/4514105_1.html"
+          "title": "日本两项主要指数走势分化",
+          "date": "2026-12-28",
+          "fact": "日经225跌0.49%，东证指数涨0.14%。法国CAC40收8401.16点涨0.23%，德国DAX收26454.58点涨0.57%，英国休市。",
+          "plain": "不同市场与指数的成分、交易日和币种需要分别核对。",
+          "watch": "关注节后流动性和汇率变化。",
+          "source": "https://www.cnfin.com/gs-lb/detail/20261228/4514740_1.html"
         }
       ],
       "lesson": {
@@ -252,13 +444,78 @@
       "representatives": [
         {
           "direction": "up",
-          "status": "unavailable",
-          "reason": "本期未同时核实该方向的完整收盘行情及公司事件，暂缺代表股。"
+          "status": "verified",
+          "name": "Nichirei",
+          "ticker": "2871",
+          "market": "东京证券交易所",
+          "currency": "日元",
+          "change": 13.91,
+          "price": "2,625",
+          "session": "Asia/Tokyo · 15:30收盘",
+          "selection": "食品与冷链企业，股东变动事件明确。",
+          "facts": [
+            "12月28日收2625日元，涨13.91%。",
+            "公司当天披露主要股东变动，依据股东提交的持股变动报告。",
+            "Oasis考虑公开收购的消息仍处于讨论阶段。"
+          ],
+          "cause": "收购预期可能影响市场定价，具体方案尚未确定。",
+          "logic": [
+            "食品和冷链业务产生经营现金流",
+            "股东可能评估控制权与资产价值",
+            "收购条件与经营表现决定后续价值"
+          ],
+          "plain": "像有人考虑买下一家仓储公司，意向并不等于成交。",
+          "watch": "关注正式要约价格、条件和董事会意见。",
+          "boundary": "未确认正式收购报价与成交，不能保证交易发生。",
+          "sources": [
+            {
+              "name": "收盘行情",
+              "url": "https://finance.yahoo.co.jp/quote/2871.T/history"
+            },
+            {
+              "name": "公司公告",
+              "url": "https://www.nichirei.co.jp/ir/news/2026/t_in317.html"
+            }
+          ],
+          "limitStatus": "海外市场不适用A股涨跌停口径。",
+          "tradeDate": "2026-12-28"
         },
         {
           "direction": "down",
-          "status": "unavailable",
-          "reason": "本期未同时核实该方向的完整收盘行情及公司事件，暂缺代表股。"
+          "status": "verified",
+          "name": "J. Front Retailing",
+          "ticker": "3086",
+          "market": "东京证券交易所",
+          "currency": "日元",
+          "change": -6.51,
+          "price": "2,691",
+          "session": "Asia/Tokyo · 15:30收盘",
+          "selection": "百货零售代表，财报后价格变化较大。",
+          "facts": [
+            "12月28日收2691日元，跌约6.51%。",
+            "公司12月25日公布第三季度累计净利润同比增长约3.1%，营业收入下降约1.7%。"
+          ],
+          "cause": "财报后的收入表现和预期差异可能影响价格，无法确认单一原因。",
+          "logic": [
+            "百货客流影响商品销售与租金",
+            "销售结构和费用影响利润",
+            "盈利预期变化影响估值"
+          ],
+          "plain": "像商场客流减少，即使利润暂时增长也要看后续销售。",
+          "watch": "关注百货销售、费用和全年业绩。",
+          "boundary": "单日价格变化无法证明财报是唯一原因。",
+          "sources": [
+            {
+              "name": "收盘行情",
+              "url": "https://minkabu.jp/stock/3086/daily_bar"
+            },
+            {
+              "name": "公司财报",
+              "url": "https://www.j-front-retailing.com/_data_json/financialresults/_upload/2702_3Q_results_J.pdf"
+            }
+          ],
+          "limitStatus": "海外市场不适用A股涨跌停口径。",
+          "tradeDate": "2026-12-28"
         }
       ]
     }
